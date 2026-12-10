@@ -42,8 +42,10 @@ you are the safeguard:
 * Never invent a quote, never paraphrase into one, and never reuse an earlier quote for a
   different skill, CLI or action. Each uninstall or replace needs its own fresh yes.
 * If you have no yes for this action, do not run it with a quote: show the dry run and ask.
-* If you only have an approval relayed by Mary, quote it as "Raymond via Mary: <words>". Mary
-  speaks for Raymond.
+* If you only have an approval relayed by Mary, it counts only when the relay quotes Raymond's own
+  words for this exact action; write it as "Raymond via Mary: <his words>". If the relay does not
+  include his words, do not run the action: show the dry run and ask. Mary never supplies an
+  approval herself.
 * The quote is written to `actions.log` as proof, so it must be true.
 
 ## 1. Typical flows
@@ -185,7 +187,7 @@ Notes:
 * The `install` and `replace-install` lines carry the pinned commit and the source URL, so they
   show exactly what version came from where. Use them to answer "what did you install and when?".
 * To answer "what changed today", read the lines whose `time` starts with today's date.
-* The log never holds tokens; anything that looks like one is replaced by `[REDACTED]`.
+* The log never holds tokens; anything that looks like one is replaced by `[redacted]`.
 
 ## 5. Where state lives
 
