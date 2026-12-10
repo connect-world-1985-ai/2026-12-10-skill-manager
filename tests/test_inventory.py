@@ -150,6 +150,37 @@ class UT15_Check(Base):
         code, out, err = self.run_cli("check", "--cli", "cursor", "--name", "sm-test-alpha", "--format", "json")
         self.assertEqual(json.loads(out)["results"][0]["status"], "up-to-date")
 
+    def _log(self):
+        return [json.loads(x) for x in read_text(os.path.join(self.state_dir, "actions.log")).splitlines()]
+
+    def test_install_and_replace_log_pinned_commit_and_source_url(self):
+        code, out, err = self.run_cli("install", "--cli", "cursor", "--url", URL + "sm-test-alpha", "--format", "json")
+        self.assertEqual(code, 0, err)
+        d1 = json.loads(out)
+        ins = [x for x in self._log() if x["action"] == "install"]
+        self.assertEqual(len(ins), 1)
+        det = ins[0]["detail"]
+        self.assertEqual(det["pinned_commit"], d1["pinned_commit"])
+        self.assertEqual(det["source_url"], d1["source_url"])
+        self.assertEqual((det["cli"], det["skill"], det["folder_path"]), ("cursor", "sm-test-alpha", "skills/sm-test-alpha"))
+        self.assertEqual(det["repo"], d1["repo"])
+        self.assertIn("from", det)
+        f2 = dict(self.files)
+        f2["skills/sm-test-alpha/SKILL.md"] = ("100644", b"---\nname: sm-test-alpha\ndescription: v2\n---\n")
+        c2 = self.repo.commit(f2, ref="main")
+        code, out, err = self.run_cli("install", "--cli", "cursor", "--url", URL + "sm-test-alpha", "--replace",
+                                      "--yes-raymond", "Yes, replace alpha.", "--format", "json")
+        self.assertEqual(code, 0, err)
+        log = self._log()
+        rep = [x for x in log if x["action"] == "replace-install"]
+        self.assertEqual(len(rep), 1)
+        self.assertEqual(rep[0]["detail"]["pinned_commit"], c2)
+        self.assertEqual(rep[0]["detail"]["source_url"], json.loads(out)["source_url"])
+        old = [x for x in log if x["action"] == "replace-move-old-to-trash"][0]
+        # trash layout: <state>/trash/<timestamp>-<pid>/<cli>/<name>
+        rel = os.path.relpath(old["path"], os.path.join(self.state_dir, "trash")).replace(os.sep, "/").split("/")
+        self.assertEqual((len(rel), rel[1], rel[2]), (3, "cursor", "sm-test-alpha"))
+
     def test_replace_refuses_unrecorded(self):
         mkskill(os.path.join(self.home, ".cursor", "skills", "sm-test-gamma"))
         code, out, err = self.run_cli("install", "--cli", "cursor", "--url", URL + "sm-test-gamma", "--replace",

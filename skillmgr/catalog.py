@@ -7,7 +7,7 @@ G11 / design 4.2: extra seeds (STATE_DIR/extra-seeds.txt) are always included.
 """
 import time
 
-from .errors import GitHubError, NotFound, RateLimited
+from .errors import AuthError, CatalogRefreshFailed, GitHubError, NotFound, RateLimited
 from . import util
 
 CATALOG_FILE = "catalog.json"
@@ -19,6 +19,7 @@ TOPIC_QUERIES = [
     ("agent-skill", 1), ("skills-md", 1), ("skill-md", 1),
 ]
 TREE_SPACING = 1.0
+MAX_FAILED_FRACTION = 0.10  # more than this share of seeds failing (not 404) rejects the refresh
 MIN_CORE_BUDGET = 500
 MIN_GRAPHQL_BUDGET = 200
 
@@ -145,6 +146,7 @@ def refresh(client, state, now=None, reason="on demand", progress=None):
     client.limiter.spacing["core"] = TREE_SPACING
     stats = {"seeds": len(seeds), "tree_calls": 0, "not_modified": 0, "errors": 0, "truncated": 0}
     out = []
+    hard_failed = []  # seeds whose tree call failed with something other than 404
     try:
         for i, s in enumerate(seeds):
             if progress:
@@ -161,9 +163,10 @@ def refresh(client, state, now=None, reason="on demand", progress=None):
                 notes.append("seed %s: tree not found" % s["full_name"])
                 continue
             except GitHubError as e:
-                if isinstance(e, RateLimited):
-                    raise
+                if isinstance(e, (RateLimited, AuthError)):
+                    raise  # a 401 goes back to Mary (design 11); a rate limit is waited out or reported
                 stats["errors"] += 1
+                hard_failed.append("%s: %s" % (s["full_name"], e.message[:100]))
                 notes.append("seed %s: %s" % (s["full_name"], e.message[:120]))
                 if prev:
                     out.append(dict(prev, **{k: s[k] for k in ("stars", "archived", "extra")}))
@@ -183,6 +186,15 @@ def refresh(client, state, now=None, reason="on demand", progress=None):
             out.append(entry)
     finally:
         client.limiter.spacing["core"] = old_limit
+
+    # F1: never save (and never stamp as fresh) a catalog that mostly failed to build.
+    kept = "I kept the old catalog." if old.get("seeds") else "No catalog was saved."
+    if not seeds:
+        raise CatalogRefreshFailed("GitHub returned no skill repositories for the catalog. %s Try again later." % kept)
+    if len(hard_failed) > MAX_FAILED_FRACTION * len(seeds):
+        raise CatalogRefreshFailed("%d of %d skill repositories could not be read from GitHub (for example %s). %s "
+                                   "Try again later." % (len(hard_failed), len(seeds), hard_failed[0],
+                                                         kept))
 
     cat = {
         "schema": SCHEMA,

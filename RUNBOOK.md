@@ -35,8 +35,16 @@ Raymond asks for a skill. Read it before your first command each session.
 * an install from an **archived** repo (`--confirm-archived`)
 * an install larger than 500 files or 5 MB (`--allow-large`)
 
-Never invent a quote. If you only have an approval relayed by Mary, quote it as
-"Raymond via Mary: <words>". Mary speaks for Raymond.
+**Quote rule.** The `--yes-raymond` value must be Raymond's actual words, copied from what he said
+in this conversation about this exact action. The tool only checks that something was passed, so
+you are the safeguard:
+
+* Never invent a quote, never paraphrase into one, and never reuse an earlier quote for a
+  different skill, CLI or action. Each uninstall or replace needs its own fresh yes.
+* If you have no yes for this action, do not run it with a quote: show the dry run and ask.
+* If you only have an approval relayed by Mary, quote it as "Raymond via Mary: <words>". Mary
+  speaks for Raymond.
+* The quote is written to `actions.log` as proof, so it must be true.
 
 ## 1. Typical flows
 
@@ -99,7 +107,7 @@ renames anything; just tell Raymond.
 1. `uninstall --cli <one> --name X` is a dry run. It shows the exact folder.
 2. Read the folder path to Raymond and ask: "Remove X from <CLI>? Yes or no."
 3. Only after a clear yes: `uninstall --cli <one> --name X --yes-raymond "<his words>"`.
-4. The folder goes to `~/.skill-manager/trash/<timestamp>-<pid>/X`. It can be moved back.
+4. The folder goes to `~/.skill-manager/trash/<timestamp>-<pid>/<cli>/X`. It can be moved back.
 
 One CLI per uninstall. Repeat for each CLI.
 
@@ -138,31 +146,46 @@ agent:
 
 ## 4. Reading the audit log
 
-`~/.skill-manager/actions.log` holds one JSON object per line:
+`~/.skill-manager/actions.log` (`%USERPROFILE%\.skill-manager\actions.log` on Windows, or under
+`--state-dir`) is written by the **tool itself**, never by you. It is append-only: do not edit it.
+It holds one JSON object per line:
 
 ```
 {"time": "2026-12-10T11:02:03+08:00", "pid": 1234, "command": "install",
  "action": "install", "path": "/home/u/.cursor/skills/pdf", "detail": {...}}
 ```
 
-`action` values:
+Every line has `time`, `pid`, `command` (the tool command that wrote it) and `action`.
+`path` and `detail` are present when the table says so. `search`, `install`, `check`,
+`uninstall` and `catalog refresh/add-seed/remove-seed` write to the log. `list`, `paths`,
+`catalog status` and `catalog seeds` change nothing and are not logged.
 
-| Action | Meaning |
-|---|---|
-| `command-start` | `detail.argv` |
-| `command-end` | `detail.exit`, `api_calls`, `http_statuses` |
-| `install` | `detail.pinned_commit`, `source_url`, `files` |
-| `replace` | as install, plus where the old copy went |
-| `uninstall` | `detail.raymond_yes` and `trash_path` |
-| `move-to-trash` | a folder moved to the tool's trash |
-| `restore` | a failed replace put the old copy back |
-| `record-update` | `check` wrote last-checked fields |
-| `catalog-refresh` | the catalog was rebuilt |
-| `seed-add` / `seed-remove` | the extra seed list changed |
+| Action | `path` | Extra fields | Meaning |
+|---|---|---|---|
+| `command-start` | none | top-level `argv` (list) | a logged command began |
+| `command-end` | none | `detail.exit`, `detail.api_calls`, `detail.http_statuses` | the command finished |
+| `staging-create` | the staging folder | none | an install made its own temp folder under `staging/` |
+| `install` | the new skill folder | `detail.cli`, `skill`, `repo`, `folder_path`, **`pinned_commit`**, **`source_url`**, `from` (staging copy), `how` (`rename` or `copy`) | a skill was installed for one CLI (one line per CLI) |
+| `replace-install` | the skill folder | same as `install` | an approved replace put the new version in place |
+| `replace-move-old-to-trash` | the trash copy of the old version | `detail.from`, `how` | the old version was moved to the trash first |
+| `replace-restore-old` | the skill folder | `detail.from`, `how` | the replace failed, so the old version was put back |
+| `uninstall-move-to-trash` | the trash copy | `detail.from`, `how` | the folder moved to the trash |
+| `uninstall` | the folder that was removed | `detail.cli`, `name`, `trash`, `raymond_yes` (quote, cut at 300 characters) | the approved uninstall finished; this is the proof of Raymond's yes |
+| `delete-own-staging` | the staging folder | none | the tool removed its own temp folder (also after a copy-then-remove move). It never deletes anything else |
+| `state-write` | the state file | `detail.seeds` for `extra-seeds.txt` | the tool wrote `catalog.json`, `last-search.json` or `extra-seeds.txt` (`ratelimit.json` is not logged) |
+| `record-update` | the skill's `.skill-manager.json` | `detail.field` (`last_checked_at`), `detail.result` | `check` wrote its last-checked fields |
+| `catalog-refresh` | `catalog.json` | `detail.reason`, `seeds`, `folders`, plus counts | the catalog was rebuilt |
 
-To answer "what changed today", read the lines whose `time` starts with today's date.
-The log never holds tokens; anything that looks like one is replaced by `[REDACTED]`.
-`list` is not logged because it changes nothing.
+Notes:
+
+* A successful install for one CLI normally gives: `staging-create`, `install`, `delete-own-staging`.
+  A replace gives: `staging-create`, `replace-move-old-to-trash`, `replace-install`, `delete-own-staging`.
+* The trash path is `<state dir>/trash/<timestamp>-<pid>/<cli>/<name>`, for example
+  `~/.skill-manager/trash/20261210-110203-1234/cursor/pdf`. The tool never empties it.
+* The `install` and `replace-install` lines carry the pinned commit and the source URL, so they
+  show exactly what version came from where. Use them to answer "what did you install and when?".
+* To answer "what changed today", read the lines whose `time` starts with today's date.
+* The log never holds tokens; anything that looks like one is replaced by `[REDACTED]`.
 
 ## 5. Where state lives
 
@@ -175,7 +198,7 @@ The log never holds tokens; anything that looks like one is replaced by `[REDACT
 | last search | `last-search.json` |
 | pacing | `ratelimit.json` |
 | extra catalog seeds | `extra-seeds.txt` (`catalog add-seed owner/repo`) |
-| trash | `trash/` (never emptied by the tool) |
+| trash | `trash/<timestamp>-<pid>/<cli>/<name>` (never emptied by the tool) |
 
 `python3 skill_manager.py paths` prints all of these for the current machine.
 
@@ -189,6 +212,10 @@ The log never holds tokens; anything that looks like one is replaced by `[REDACT
 * It prints one plain message, safe to read aloud. Pass it on; do not loop the command.
 * Exit 5 (rate limited, wait too long): tell Raymond when to try again (the message says).
 * Exit 6: `gh` is not logged in. Hand to Mary.
+* Exit 4 with "could not be read from GitHub ... I kept the old catalog": more than 10% of the
+  catalog's repositories failed to load (not "not found"). The tool saved nothing new, so the old
+  catalog and its age are unchanged. A search still works from the old catalog and says so. Wait and
+  try `catalog refresh` later; do not loop.
 * Exit 8: a downloaded file did not match its git hash. Nothing was installed. Try once
   more later; if it repeats, report it.
 * Set `SKILL_MANAGER_DEBUG=1` only when diagnosing; it shows stack traces.

@@ -5,8 +5,8 @@ import unittest
 
 from helpers import Sandbox, fixture, fixture_skills_repo, read_bytes
 from skillmgr import catalog as C
-from skillmgr.errors import RateLimited
-from skillmgr.github import Client
+from skillmgr.errors import AuthError, CatalogRefreshFailed, RateLimited
+from skillmgr.github import Client, Response
 from skillmgr.state import State
 
 
@@ -85,6 +85,87 @@ class UT08_CatalogRefresh(Sandbox):
         with self.assertRaises(RateLimited):
             C.refresh(self.client, self.state, self.clock())
         self.assertEqual(read_bytes(os.path.join(self.state_dir, "catalog.json")), before)
+
+    # ---- F1: refresh failures must never be saved as a fresh catalog
+    def _fail_trees(self, status, first_n=None, only=None):
+        """Make tree calls answer `status` (for the first N distinct repos, or the named ones)."""
+        orig = self.gh.request
+        seen = []
+
+        def req(method, path, params=None, headers=None, body=None):
+            if "/git/trees/" in path:
+                repo = path.split("/")[1] + "/" + path.split("/")[2]
+                if repo not in seen:
+                    seen.append(repo)
+                if (first_n is None or seen.index(repo) < first_n) and (only is None or repo.lower() in only):
+                    self.gh.calls.append(("core", method, path, {}, None, self.clock()))
+                    return Response(status, {"x-ratelimit-remaining": "4000", "x-ratelimit-resource": "core"}, b'{"message":"x"}')
+            return orig(method, path, params, headers, body)
+        self.gh.request = req
+
+    def _old_catalog(self):
+        C.refresh(self.client, self.state, self.clock())
+        self.clock.advance(8 * 86400)
+        return read_bytes(os.path.join(self.state_dir, "catalog.json"))
+
+    def test_f1_401_is_reraised_and_nothing_saved(self):
+        before = self._old_catalog()
+        self._fail_trees(401, first_n=1)
+        with self.assertRaises(AuthError):
+            C.refresh(self.client, self.state, self.clock())
+        self.assertEqual(read_bytes(os.path.join(self.state_dir, "catalog.json")), before)
+
+    def test_f1_401_exit_code_6_from_command_and_from_search(self):
+        self._old_catalog()
+        self._fail_trees(401, first_n=1)
+        code, out, err = self.run_cli("catalog", "refresh")
+        self.assertEqual(code, 6, err)
+        self.assertIn("Mary", err)
+        code, out, err = self.run_cli("search", "pdf")
+        self.assertEqual(code, 6, "search must not swallow a 401 during its catalog refresh")
+
+    def test_f1_over_10_percent_non_404_failures_keep_old_catalog(self):
+        before = self._old_catalog()
+        n_fail = int(C.SEED_COUNT * 0.10) + 1  # 7 of 60 is more than 10%
+        self._fail_trees(502, first_n=n_fail)
+        with self.assertRaises(CatalogRefreshFailed) as cm:
+            C.refresh(self.client, self.state, self.clock())
+        self.assertIn("%d of %d" % (n_fail, C.SEED_COUNT), cm.exception.message)
+        self.assertIn("kept the old catalog", cm.exception.message)
+        self.assertEqual(read_bytes(os.path.join(self.state_dir, "catalog.json")), before, "old file, old built_at")
+        code, out, err = self.run_cli("catalog", "refresh")
+        self.assertEqual(code, 4)
+        self.assertIn("kept the old catalog", err)
+        self.assertEqual(read_bytes(os.path.join(self.state_dir, "catalog.json")), before)
+
+    def test_f1_up_to_10_percent_failures_still_saved(self):
+        self._old_catalog()
+        self._fail_trees(502, first_n=int(C.SEED_COUNT * 0.10))  # exactly 6 of 60 = 10%: allowed
+        cat = C.refresh(self.client, self.state, self.clock())
+        self.assertEqual(cat["stats"]["errors"], 6)
+        self.assertEqual(len(cat["seeds"]), C.SEED_COUNT, "failed seeds keep their previous entry")
+
+    def test_f1_404_failures_keep_old_behaviour(self):
+        self._old_catalog()
+        self._fail_trees(404, first_n=20)  # a third of the seeds gone: still saved, as before
+        cat = C.refresh(self.client, self.state, self.clock())
+        self.assertEqual(cat["stats"]["errors"], 20)
+
+    def test_f1_first_build_mostly_failed_is_not_saved(self):
+        self._fail_trees(502)
+        with self.assertRaises(CatalogRefreshFailed) as cm:
+            C.refresh(self.client, self.state, self.clock())
+        self.assertIn("No catalog was saved", cm.exception.message)
+        self.assertFalse(os.path.exists(os.path.join(self.state_dir, "catalog.json")))
+
+    def test_f1_search_falls_back_to_old_catalog_on_partial_failure(self):
+        before = self._old_catalog()
+        self._fail_trees(502, first_n=10)
+        code, out, err = self.run_cli("search", "pdf", "--format", "json")
+        self.assertEqual(code, 0, err)
+        self.assertIn("used the older one", err)
+        self.assertEqual(read_bytes(os.path.join(self.state_dir, "catalog.json")), before)
+
 
     def test_truncated_tree_marked(self):
         self.gh.catalog_trees["anthropics/skills"]["body"]["truncated"] = True

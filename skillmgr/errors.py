@@ -35,6 +35,11 @@ class NetworkError(GitHubError):
     kind = "network"
 
 
+class CatalogRefreshFailed(NetworkError):
+    """Too many seed trees failed (not 404): the old catalog is kept, nothing new is saved."""
+    kind = "catalog-refresh-failed"
+
+
 class RateLimited(GitHubError):
     exit_code = 5
     kind = "rate-limited"

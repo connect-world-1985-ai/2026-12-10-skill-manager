@@ -243,16 +243,16 @@ def trash_dir(state, clock=None):
     return os.path.join(state.path, "trash", "%s-%d" % (stamp, os.getpid()))
 
 
-def move_folder(src, dst, state, action):
+def move_folder(src, dst, state, action, extra=None):
     """Rename; if the trash or staging is on another drive, copy then remove
-    our own source copy (never a link)."""
+    our own source copy (never a link). `extra` adds fields to the log detail."""
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     try:
         os.rename(src, dst)
-        state.log(action, path=dst, detail={"from": src, "how": "rename"})
+        state.log(action, path=dst, detail=dict({"from": src, "how": "rename"}, **(extra or {})))
     except OSError:
         copy_tree_plain(src, dst)
-        state.log(action, path=dst, detail={"from": src, "how": "copy"})
+        state.log(action, path=dst, detail=dict({"from": src, "how": "copy"}, **(extra or {})))
         shutil.rmtree(src)
         state.log("delete-own-staging", path=src)
 
@@ -396,7 +396,9 @@ def install(ctx, clis, url=None, result=None, skill=None, confirm_archived=False
                 trashed = os.path.join(trash_dir(state, ctx.clock), cli, skill_name)
                 move_folder(dest, trashed, state, "replace-move-old-to-trash")
             try:
-                move_folder(per, dest, state, "install" if not replace else "replace-install")
+                move_folder(per, dest, state, "install" if not replace else "replace-install",
+                            extra={"cli": cli, "skill": skill_name, "repo": full, "folder_path": repo_folder,
+                                   "pinned_commit": pin, "source_url": src["source_url"]})
             except Exception:
                 if trashed and not os.path.lexists(dest):
                     move_folder(trashed, dest, state, "replace-restore-old")

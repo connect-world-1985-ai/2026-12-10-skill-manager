@@ -84,7 +84,7 @@ It needs `--yes-raymond`, and the old copy goes to the tool's trash.
 * `check` compares the recorded folder tree oid with the default-branch HEAD. A moved HEAD
   alone is never reported as an update. It writes only `last_checked_at` and `last_check_result`.
 * `uninstall` is a dry run unless `--yes-raymond "<quote>"` is given. It moves the folder
-  to `~/.skill-manager/trash/` and never deletes it.
+  to `~/.skill-manager/trash/<timestamp>-<pid>/<cli>/<name>` and never deletes it.
 
 ### State and audit log
 
@@ -96,9 +96,9 @@ It needs `--yes-raymond`, and the old copy goes to the tool's trash.
 | `last-search.json` | the last search, so "number 2" and "more" work later |
 | `ratelimit.json` | pacing state |
 | `extra-seeds.txt` | extra catalog seeds |
-| `actions.log` | the audit log, one JSON object per line |
+| `actions.log` | the audit log, one JSON object per line, written by the tool (install lines carry the pinned commit and source URL; see RUNBOOK §4) |
 | `staging/` | temporary download folder |
-| `trash/` | removed and replaced folders |
+| `trash/` | removed and replaced folders, as `trash/<timestamp>-<pid>/<cli>/<name>` |
 
 ### Exit codes
 

@@ -120,6 +120,8 @@ def cmd_search(ctx, args, out):
         batch = ctx.client.limiter.note_query() or args.batch
         ctx.client.limiter.batch = batch
         cat, cinfo = S.catalog_for_search(ctx.client, ctx.state, now, notify=lambda t: _say(ctx, t))
+        if cinfo.get("stale_used"):
+            _say(ctx, "I could not refresh the skill catalog just now, so I used the older one.")
         rows, meta = S.run_search(q, ctx.client, cat, args.deeper)
         meta.update(catalog=cinfo, batch=batch)
         start = 0
