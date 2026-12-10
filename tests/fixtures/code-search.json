@@ -1,0 +1,7153 @@
+[
+{
+"source": "design-e2e-pdf-a",
+"q": "filename:SKILL.md path:skills/pdf",
+"page": 1,
+"status": 200,
+"headers": {
+"X-Ratelimit-Limit": "10",
+"X-Ratelimit-Remaining": "9",
+"X-Ratelimit-Reset": "1796829220",
+"X-Ratelimit-Resource": "code_search",
+"X-Ratelimit-Used": "1"
+},
+"body": {
+"total_count": 568,
+"incomplete_results": false,
+"items": [
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "4e0662ff45b310a25b081da49c20375cd3befe4a",
+"repository": {
+"full_name": "OpenBMB/PilotDeck",
+"id": 1246399437,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "7be3a2c14741bf9b15c41b430edb224d1cb51330",
+"repository": {
+"full_name": "spinabot/brigade",
+"id": 1274498048,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "3dda25960e9091ce35aceae56d4e6ee181375e97",
+"repository": {
+"full_name": "K-Dense-AI/claude-scientific-writer",
+"id": 1084058975,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "4084dff68454fd1fba39064ba2313a50ec2aecc4",
+"repository": {
+"full_name": "openakita/openakita",
+"id": 1146153471,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/del4pdf/SKILL.md",
+"sha": "802b88e8a554573fb40bc6a8d6af38fd305833fa",
+"repository": {
+"full_name": "CoderWanFeng/python-office",
+"id": 484368271,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/txt2pdf/SKILL.md",
+"sha": "4f871edef42460fe2e98f368085ba9c235ecd5aa",
+"repository": {
+"full_name": "CoderWanFeng/python-office",
+"id": 484368271,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/pdf2imgs/SKILL.md",
+"sha": "555302962e266455d08672643d7f02d8a4692464",
+"repository": {
+"full_name": "CoderWanFeng/python-office",
+"id": 484368271,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/pdf2docx/SKILL.md",
+"sha": "0fbb68a72836739494fc5d8c16f397518d8154ff",
+"repository": {
+"full_name": "CoderWanFeng/python-office",
+"id": 484368271,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/add_mark/SKILL.md",
+"sha": "5d61c8fecab49fe2034543e0843af14e2a61e0d5",
+"repository": {
+"full_name": "CoderWanFeng/python-office",
+"id": 484368271,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/merge2pdf/SKILL.md",
+"sha": "f3ab1cb567049eec398aec494eb6fde3aa619abd",
+"repository": {
+"full_name": "CoderWanFeng/python-office",
+"id": 484368271,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/split4pdf/SKILL.md",
+"sha": "3969a7bc33008617530293c37cb01a066712b343",
+"repository": {
+"full_name": "CoderWanFeng/python-office",
+"id": 484368271,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/encrypt4pdf/SKILL.md",
+"sha": "eee254630cee5eadbb93eb8fe4f6dc45398ab09e",
+"repository": {
+"full_name": "CoderWanFeng/python-office",
+"id": 484368271,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/decrypt4pdf/SKILL.md",
+"sha": "28f2233556f26116e174bce66dbc15e292e73f74",
+"repository": {
+"full_name": "CoderWanFeng/python-office",
+"id": 484368271,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/add_watermark/SKILL.md",
+"sha": "2c1ce9d3b634bd7ffa5b420275d7932b898a69e8",
+"repository": {
+"full_name": "CoderWanFeng/python-office",
+"id": 484368271,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/add_img_water/SKILL.md",
+"sha": "906ae74a273261f0c9dde09c9c3d0e1e25d92d11",
+"repository": {
+"full_name": "CoderWanFeng/python-office",
+"id": 484368271,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "SKILLs/pdf/SKILL.md",
+"sha": "ed441169bb57f28187ae0b0b886f34248593925a",
+"repository": {
+"full_name": "freestylefly/wesight",
+"id": 1232030145,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/add_text_watermark/SKILL.md",
+"sha": "4c97187528b786990e6161dae90fbbb770767dac",
+"repository": {
+"full_name": "CoderWanFeng/python-office",
+"id": 484368271,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "7d3ea0c303bfc4b5a3a8acf6265eb9cdd78cbdd1",
+"repository": {
+"full_name": "melandlabs/openloomi",
+"id": 1207008530,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/add_watermark_by_parameters/SKILL.md",
+"sha": "d5db83c8579e3ca6a205069c8d1f46222d64f89c",
+"repository": {
+"full_name": "CoderWanFeng/python-office",
+"id": 484368271,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "fd5232ffd0e1d7c1f5aa9cb396d0e782cb107452",
+"repository": {
+"full_name": "CraftOS-dev/CraftBot",
+"id": 1108131694,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "f9507894543c8794678eba2beaf0c8a32e2f577c",
+"repository": {
+"full_name": "ChatAndBuild/chatchat-skills",
+"id": 1164541819,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "ec8a2fe8e86c67c30648dc8b468a5a5e38763dd5",
+"repository": {
+"full_name": "madhvantyagi/Gnos",
+"id": 1366954458,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "e73caeba9a83e491179514a7a26a7eb68e96edd7",
+"repository": {
+"full_name": "FareedKhan-dev/claude-code-from-scratch",
+"id": 1201829038,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "0972a9e0d984e3aa2c13c613412c18b8ead49489",
+"repository": {
+"full_name": "lamm-mit/scienceclaw",
+"id": 1146879550,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "cf71bee934268d8884aeec5b018349afa91d7775",
+"repository": {
+"full_name": "JK-Ai-Era/octopi",
+"id": 1256853387,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "52e0f54ff8b8e370d216002d4d76a44d67d129c1",
+"repository": {
+"full_name": "LeastBit/Claude_skills_zh-CN",
+"id": 1079652355,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "643f298675b8ddb71ea4fe2f44a1cc9949d72ca7",
+"repository": {
+"full_name": "HybridAIOne/hybridclaw",
+"id": 1166127794,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "529f680412d23f903929bb0dbd318641f0425f76",
+"repository": {
+"full_name": "rohunj/claude-build-workflow",
+"id": 1137043228,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "8738f6b1fd51610d20c7407ba2299e72b1ac32b8",
+"repository": {
+"full_name": "holon-run/holon",
+"id": 1118865410,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "b8b07c0e4aca44b838946ed5936ab91c8100d2e7",
+"repository": {
+"full_name": "ImGoodBai/goodable",
+"id": 1130263209,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "a5bf3d8efc5a9e3c3d6f0228ea6130e1f2e91fc1",
+"repository": {
+"full_name": "nexus-research-lab/nexus",
+"id": 1174023498,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "SKILLs/pdf/SKILL.md",
+"sha": "392f455ce00a3fdb58a486f4131eb7e225644f1d",
+"repository": {
+"full_name": "rongxinzy/RongxinAI",
+"id": 1235259928,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "aae47e6cc111e040334aa2f14c4b0bb2db031e3f",
+"repository": {
+"full_name": "flonat/flonat-research",
+"id": 1162504337,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "1cff4a09b37d4f9f78d27d62134ec17cf56abd1c",
+"repository": {
+"full_name": "plurigrid/asi",
+"id": 1120896852,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "7df8048861123bee4ad4454d6ad24c8a4779ad73",
+"repository": {
+"full_name": "Rylaispirit/rylai-codex-hermes-skills",
+"id": 1328966233,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "d3e046a5ae107a6cb23cfb16c219837094ab35d3",
+"repository": {
+"full_name": "qzzqzzb/OpenClaudeScience",
+"id": 1285793705,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "b706bdcf2d14c616f26fe1e5a0400bf32fef90c1",
+"repository": {
+"full_name": "Chris-haha/learn-claude-code-java",
+"id": 1190589168,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "2edf30d5a576e8d03a6dbbb38b5b36e854b592a7",
+"repository": {
+"full_name": "huytran1120/vie-agentic-skills",
+"id": 1437365748,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "39d8be09ec2eab0eeb74d61aa16736e0a0798778",
+"repository": {
+"full_name": "PaulRBerg/agent-skills",
+"id": 1150543784,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "a37887efc77f304a7110bf4b01ef654f24be0afe",
+"repository": {
+"full_name": "dralkh/seerai",
+"id": 1113991120,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "34c55228573ca83cd284de1e69b2e5e1e599d91c",
+"repository": {
+"full_name": "sharkrebel/everything-everywhere-for-antigravity",
+"id": 1402112361,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "cb69c9154c870a1a18bb348b51fd2ed6eb681225",
+"repository": {
+"full_name": "drpedapati/sciclaw",
+"id": 1156260107,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "35cfdb9485bfcf64fefd997b7cd1e4311f7686d7",
+"repository": {
+"full_name": "laborany/laborany",
+"id": 1155477307,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "Skills/pdf/SKILL.md",
+"sha": "4926d9adbb7423fa87729756e663167f5fdcecf8",
+"repository": {
+"full_name": "FDU-INS/Insurance-Skills",
+"id": 1210519184,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "d5a57adbbf3139ee19b0f17bee8b56a258f2e621",
+"repository": {
+"full_name": "lightspeedwp/.github",
+"id": 243170989,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "6b41f7ec37f2f7e9c4c05c52640e6da2839e1c6a",
+"repository": {
+"full_name": "sheng-jie/learn-cc-csharp",
+"id": 1145665470,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "7556273158c5656ecc4c5cbb0b604cbb5f6efb6e",
+"repository": {
+"full_name": "wearetheone777/dumate2api",
+"id": 1383900297,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "f37bd057ff1c5cef893505348df183ac333f86e3",
+"repository": {
+"full_name": "openxjarvis/openclaw-python",
+"id": 1146604888,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "f62a89fb22b03d9d18d1acad125770463592da24",
+"repository": {
+"full_name": "lwmxiaobei/xbcode",
+"id": 1192259681,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "b8610d3e52fb8d221a3a5f540138f9d92146fcca",
+"repository": {
+"full_name": "inbharatai/claude-skills",
+"id": 1181843152,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "834e48038c950bec2029b711a4d7a4c7766e2309",
+"repository": {
+"full_name": "cheatcode-ai/cheatcode",
+"id": 1046361901,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "6d8887db4679cb8b6c10ab00bb1fa5a6203fc39d",
+"repository": {
+"full_name": "Zuofeng198/Keji-agent",
+"id": 1257084734,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "017cd16a719c2201c0491e04fbbd618d0d8f30b5",
+"repository": {
+"full_name": "PHclaw/agentflow",
+"id": 1200220252,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "e8c77d71c79300266943903293ab9cefe9e0a41d",
+"repository": {
+"full_name": "GTMify/aigtm",
+"id": 1186892786,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "044120b48b3fc2302574b07c6bf98e4d99035648",
+"repository": {
+"full_name": "ldclabs/anda-bot",
+"id": 1221996342,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "b35bc743b7d916b55ecb6ad595bdd8211ab4bbde",
+"repository": {
+"full_name": "XCode-NLP/KodaSkills",
+"id": 1184199076,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "Skills/pdf/SKILL.md",
+"sha": "8ad89d15c972348ddb3b1d91c6dc57ee8b626267",
+"repository": {
+"full_name": "justinlietz93/Perfect_Prompts",
+"id": 961630162,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "43d7d12d4fa79e1ad9a16a390aaf1c5716c2545f",
+"repository": {
+"full_name": "superduck-ai/open-managed-agents",
+"id": 1290464784,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "2c2b1c9d4979e8a15769ed4cc3fd3415ffe881e6",
+"repository": {
+"full_name": "aresbit/MateBot2tg",
+"id": 1144270780,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "76718ac334e7e0381b7a678c83d382ce744208c0",
+"repository": {
+"full_name": "jim60105/copilot-prompt",
+"id": 989261360,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "4be90024ee2b3552249c22f2470b3b7a643a7f92",
+"repository": {
+"full_name": "vuralserhat86/antigravity-agentic-skills",
+"id": 1123645227,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "b12d3616125dd53ba649b0073e0e81c47c4142b9",
+"repository": {
+"full_name": "MarcelLeon/skills-zh",
+"id": 1139908590,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "141c95dce90f3f43c463caac3dcb12ecadbd7a34",
+"repository": {
+"full_name": "Hongyu-yu/matsci-ai-skills",
+"id": 1124151980,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "SKILLs/pdf/SKILL.md",
+"sha": "d640fcab9cf3120dbf915b347f3625a20407bae4",
+"repository": {
+"full_name": "metaid-developers/IDBots",
+"id": 1164991097,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "eb56b4c3c9761e57025fcc0179d0cd2c9236d3be",
+"repository": {
+"full_name": "vorojar/AgentClaw",
+"id": 1164343336,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "3574a8ea00a44be1f2f096c217d17eeaf122c93d",
+"repository": {
+"full_name": "KangWang42/EpiAgentKit",
+"id": 1145302622,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "cce2be920a70ef77ac9005f5ed781b9bdb9a8880",
+"repository": {
+"full_name": "haomingz/kimi-skills",
+"id": 1216717380,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "88f4f497f31c71534bb075a15e790c38ba35dc98",
+"repository": {
+"full_name": "serejaris/kimi-skills",
+"id": 1304413822,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "Skills/pdf/pdf_skill/SKILL.md",
+"sha": "8ad89d15c972348ddb3b1d91c6dc57ee8b626267",
+"repository": {
+"full_name": "justinlietz93/Perfect_Prompts",
+"id": 961630162,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "34a0e5e77ecad42d5e47d8a454b024de580a4dcf",
+"repository": {
+"full_name": "TheArchitectit/awesome-cline-skills",
+"id": 1220629898,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "c9626609d24852bc12d44890ec3057e5eccad4ee",
+"repository": {
+"full_name": "joemccann/pi-pdf",
+"id": 1188757184,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "c8107749978ff47490b804b68240caecb9cfed3d",
+"repository": {
+"full_name": "pumu21600-boop/Pawch-Agent",
+"id": 1445691291,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "56063d9e145e4063e5446f2292d5d084674dc938",
+"repository": {
+"full_name": "Dirtytrii/codex-skills",
+"id": 1258005586,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "b3ccef50485d061da726de0362ebe92836c309b4",
+"repository": {
+"full_name": "giienew/exsala-hermes-mod",
+"id": 1428946839,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "f6a22ddf88fdc7e7b7603f4c9064cc51bd930ad9",
+"repository": {
+"full_name": "roadsidedev/OpenClaw-Awesome-Skills",
+"id": 1147108018,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "607252c75cd2cee9607d48880057b8ec5f1c65e0",
+"repository": {
+"full_name": "Bbeierle12/Skill-MCP-Claude",
+"id": 1115478818,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "a996d52b532ff8f4664af6371f52928b6fbdcbaa",
+"repository": {
+"full_name": "krishagel/geoffrey",
+"id": 1099057483,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "decb4a8f4c7dc561e6b94fd64867baec946319f8",
+"repository": {
+"full_name": "datalayer/agent-codemode",
+"id": 1096801501,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "8cc0c17957f579c52dc76a0abdc7258a0d6cfedc",
+"repository": {
+"full_name": "ZSHYC/pdf-master",
+"id": 1209469554,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "bb113f78f984273ca13b9302975c6d9e13268f08",
+"repository": {
+"full_name": "Dannykkh/skill-olympus",
+"id": 1141143480,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "4f2e9a9023ac6cc53756c939b3549529c35be952",
+"repository": {
+"full_name": "zhaoxinyi02/ClawPanel-Plugins",
+"id": 1167345103,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "c985b89d400d1c276277f16354bb76025211c56a",
+"repository": {
+"full_name": "galyarderlabs/galyarder-design",
+"id": 1249260030,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "072f4efda02bd53880dd82b066b27f94974611fb",
+"repository": {
+"full_name": "MRWillisT/PullNexus",
+"id": 1225267310,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "1c2647e1aa6b9568468c72a2e8474fd5badb2162",
+"repository": {
+"full_name": "ngxtm/devkit",
+"id": 1143495972,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "e7f9c9bda62f9711ffd4a90fd27544c2d9266a8b",
+"repository": {
+"full_name": "JantonioFC/skillsbank",
+"id": 1158362327,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "96623d2353e751cb77c65d447df4b2fd112a5fea",
+"repository": {
+"full_name": "logeshv586-code/AIproductfactory",
+"id": 1214131687,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "2e8982a3ff10f05b98aebf1bbc217f77b87b4ffd",
+"repository": {
+"full_name": "ranbot-ai/awesome-skills",
+"id": 1141232663,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "b82fa18b2042452018b3494814298708a3935b4e",
+"repository": {
+"full_name": "BaiGanio/aperio",
+"id": 1176308591,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "f3418e3432560c5441cdb4621a32df4ff637f777",
+"repository": {
+"full_name": "kolega-ai/kolega-skills",
+"id": 1302616404,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "ddbce006f38a52ceea9235aeaaa39cef70da87e3",
+"repository": {
+"full_name": "truongpx396/learn-harness-engineering-by-building-mini-claude-code",
+"id": 1217651932,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "Skills/pdf/SKILL.md",
+"sha": "8fbe9a3b2a512d2b4d2895c8786b06d969b0206e",
+"repository": {
+"full_name": "cf-gbroady/PromptTemplateLibrary",
+"id": 971684994,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "f7f039ab1f45119c6ee948d6c98a3194a86e9a26",
+"repository": {
+"full_name": "muhdaliyan/zeer",
+"id": 1166653164,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "4c0ab7ef66159532360bd10d173ad146817dd228",
+"repository": {
+"full_name": "raktim-mondol/hermes-plugin-researchcraft",
+"id": 1358733419,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "fd5d56058f10202e4f50a30bc2906f39696024a1",
+"repository": {
+"full_name": "ProjectZeroDays/OpenFable-v2",
+"id": 1381011845,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "14b6bf18d5e9787de30b0d4cfd484a482a90602d",
+"repository": {
+"full_name": "kmshihab7878/claude-code-setup",
+"id": 1204267223,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "c7245afef7c58627124e111c8e906018915cfe91",
+"repository": {
+"full_name": "nxxxsooo/clean-design",
+"id": 1327900758,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "938c1848a3dfc553b410e115ee0f8458c1e31d87",
+"repository": {
+"full_name": "HarrisXiu/WinAgent",
+"id": 1310961561,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "089f333a8991d86127262b3fe2a68d8a9f8834bd",
+"repository": {
+"full_name": "jhy0285/monofield",
+"id": 1286674148,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "421c9b7e6ccc46ba87c91db7ab0555cb56218516",
+"repository": {
+"full_name": "plc1220/HelpUDoc",
+"id": 1083806773,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "08b68225bd00262748c6491ed4a56709837b8d0a",
+"repository": {
+"full_name": "NaveedTechLab/skills-library",
+"id": 1225451383,
+"fork": false
+}
+}
+]
+}
+},
+{
+"source": "design-e2e-pdf-b",
+"q": "filename:SKILL.md path:pdf",
+"page": 1,
+"status": 200,
+"headers": {
+"X-Ratelimit-Limit": "10",
+"X-Ratelimit-Remaining": "8",
+"X-Ratelimit-Reset": "1796829220",
+"X-Ratelimit-Resource": "code_search",
+"X-Ratelimit-Used": "2"
+},
+"body": {
+"total_count": 256,
+"incomplete_results": false,
+"items": [
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "f6a22ddf88fdc7e7b7603f4c9064cc51bd930ad9",
+"repository": {
+"full_name": "SpaceZephyr/myskill",
+"id": 1130923163,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "d3e046a5ae107a6cb23cfb16c219837094ab35d3",
+"repository": {
+"full_name": "TFboy1/academic-paper-writer",
+"id": 1156110775,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "3b68cd2052fbdaa6694a38769462326efc8a3d09",
+"repository": {
+"full_name": "linxuan-sys/opencode-skills-chinese",
+"id": 1217951987,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "08ff675d89dfa725295f9fd28484d0bb26a60194",
+"repository": {
+"full_name": "appautomaton/document-SKILLs",
+"id": 1140927126,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/skills/SKILL.md",
+"sha": "bff66caf27eb8f1c8714af97e86ce6c372a0737f",
+"repository": {
+"full_name": "iii-hq/workers",
+"id": 1185701685,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "bd565f58ed9346c93735c89189631cb28a0f86dc",
+"repository": {
+"full_name": "stvlynn/dingtalk-wukong-skills",
+"id": 1186112718,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "c911ff96e89c35adacc94d360001c55cb8aac6dc",
+"repository": {
+"full_name": "Immortalqx/my_codex_skills",
+"id": 1219882017,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/docs/SKILL.md",
+"sha": "f6a22ddf88fdc7e7b7603f4c9064cc51bd930ad9",
+"repository": {
+"full_name": "stvlynn/dingtalk-wukong-skills",
+"id": 1186112718,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "8b979c0f7e254ebb594aea544d72a7950de2ff0d",
+"repository": {
+"full_name": "PracticalSwan/agent-skills",
+"id": 1162812974,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "0a0469b112a4116622f1b5688bdc4c54d3dd6706",
+"repository": {
+"full_name": "BoHeFan/academic-paper-writer-pro-2",
+"id": 1214543765,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "f4c4f85c382fbe96b689868337974394fa53eae4",
+"repository": {
+"full_name": "AutumnsGrove/ClaudeSkills",
+"id": 1083406617,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "f6a22ddf88fdc7e7b7603f4c9064cc51bd930ad9",
+"repository": {
+"full_name": "ttmouse/skills",
+"id": 1124636979,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "24e0acd8be4766cc77a8737677c2137e2a45ba6e",
+"repository": {
+"full_name": "wulaosiji/skills",
+"id": 1168787190,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "f6a22ddf88fdc7e7b7603f4c9064cc51bd930ad9",
+"repository": {
+"full_name": "kunwl123456/zeroclaw-skills-collection",
+"id": 1161466637,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "9a2faee3e990d1f713e106ddff6109aaa70da67f",
+"repository": {
+"full_name": "HarnessRouter/skills",
+"id": 1305258754,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "c76b844af881ab373d6682794d4b9e762672bc85",
+"repository": {
+"full_name": "VesperaZephyr/agent-skills",
+"id": 1430806454,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "f6a22ddf88fdc7e7b7603f4c9064cc51bd930ad9",
+"repository": {
+"full_name": "SpaceZephyr/allSkills",
+"id": 1197088816,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "e642798d7026b1b7ded73e18da8475632ff73f4f",
+"repository": {
+"full_name": "fslong520/aiSkill",
+"id": 1150492502,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "8e38068dc2435832e1ec234f622a3e08e1ad102f",
+"repository": {
+"full_name": "Samin12/skills",
+"id": 1177466095,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "f6a22ddf88fdc7e7b7603f4c9064cc51bd930ad9",
+"repository": {
+"full_name": "xfstudio/skills",
+"id": 1143144541,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "f6a22ddf88fdc7e7b7603f4c9064cc51bd930ad9",
+"repository": {
+"full_name": "OpenxIntelligence/Coding-Agent-Skills",
+"id": 1120705607,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "fd5d56058f10202e4f50a30bc2906f39696024a1",
+"repository": {
+"full_name": "Minghou-Lei/codex-skills",
+"id": 1214341178,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "529f680412d23f903929bb0dbd318641f0425f76",
+"repository": {
+"full_name": "JokerRun/amp-skills",
+"id": 1130063809,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "52e88c300246773e1cdbc09424782525f926ff99",
+"repository": {
+"full_name": "Cogni-AI-OU/cogni-ai-agent-skills",
+"id": 1208871019,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "023506728275b508b3e8cbda29db10377d0b339a",
+"repository": {
+"full_name": "CODE-SAURABH/OpenSkills",
+"id": 1311888439,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "fcc02492740ee45ed890746f13dd6c5d1a2595d1",
+"repository": {
+"full_name": "oiiiwjh/skills",
+"id": 1139792665,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "241a6db398740196694fab4ce2a14e430fa0af49",
+"repository": {
+"full_name": "Heldinhow/awesome-opencode-dev-skills",
+"id": 1167169519,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "87b2b5c4b1dc4ed86a3949ce314c3270465edd84",
+"repository": {
+"full_name": "diegovasquez-ai/skills-app",
+"id": 1225879527,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "8b5ea9dccf774579b932bb9875de79911fa3cd11",
+"repository": {
+"full_name": "SanAntonio021/agents-skills",
+"id": 1218244116,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "910d494a4029b3fe606608e1527b16a9e402b858",
+"repository": {
+"full_name": "eccstartup/grok_skills_bundle",
+"id": 1276395274,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "c8d5a37254dd5f127c5ee7f0b86d79e7f2ed1220",
+"repository": {
+"full_name": "evolyob/AGY_SkillBook",
+"id": 693166074,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "d2cf02f34b1809c3aac7574a9a6e3df7bc1a534f",
+"repository": {
+"full_name": "szweibel/claude-skills",
+"id": 1091250564,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2",
+"repository": {
+"full_name": "tangyixiao/tangyixiao-skills",
+"id": 1378966174,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "8095f2e2af7f8a0bc7171fb9dddec7ef9d2bd4a1",
+"repository": {
+"full_name": "lurx/smb-ai-skills-hub",
+"id": 1374076493,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "9b4070da8da1fe7b314ff0a985a6e198849bbee8",
+"repository": {
+"full_name": "kunhai-88/skills",
+"id": 1141581588,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "094ebcfb70d81fb8046266d654031cccaafd2c95",
+"repository": {
+"full_name": "hanlinlibham/skills",
+"id": 1151091538,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "23d973087412264faf0f380422678962bdefe1b9",
+"repository": {
+"full_name": "OrgGem/cowork-skills",
+"id": 1319034690,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "8d7d874e4392a3afb1658df714a6121c81b30e3c",
+"repository": {
+"full_name": "ChenYCL/claude-skills-collection",
+"id": 1150443968,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "57c85a72d08344b12b7ff8c2bad007ce61939581",
+"repository": {
+"full_name": "VJDiPaola/skill-forge",
+"id": 1312195432,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "ada83f6d0a9db201c07949def70aa181242af384",
+"repository": {
+"full_name": "Limour-dev/pi-skills",
+"id": 1316193398,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "31d8f9e36cd803e3b82118d87a0964270d1bd680",
+"repository": {
+"full_name": "sanand0/skills",
+"id": 1451108572,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "bf016222c240dda693f3edd9cf570838efaed030",
+"repository": {
+"full_name": "Shivam990q/better-than-claude-skills",
+"id": 1224822548,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "9ea3c1e037d57e0beb342f5e15086f823507e876",
+"repository": {
+"full_name": "muffy86/mdskills-portfolio",
+"id": 1264462572,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "966c171b692b33c24c30edcd2e2a73e599e195ab",
+"repository": {
+"full_name": "n2g7/agent-skills",
+"id": 1284766487,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "8ec999b0bdc52691c4d4a80c523470f88d2adafe",
+"repository": {
+"full_name": "kibocha-solutions/skills",
+"id": 1258068210,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "958303290eebcdfe7c3b723eba42826f0f0eb4dc",
+"repository": {
+"full_name": "wsxwj123/opencode-skills-backup",
+"id": 1143222100,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "b1f00158414362c5fb23309f1e35f01742b92902",
+"repository": {
+"full_name": "dparedesi/agent-global-skills",
+"id": 1121947241,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "5d24292f23dcded3e5a1776f9c46d1c41df8e84e",
+"repository": {
+"full_name": "Luooops/skills",
+"id": 1379732080,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "a41b6c371d1392831cf80582ae1b97acc8a51b09",
+"repository": {
+"full_name": "aegntic/aiAURA",
+"id": 1231487506,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "2ebb16096901e6e99304afaaa14ea3f226ba1516",
+"repository": {
+"full_name": "chengjian-arch/lightclaw-skills",
+"id": 1231616279,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "33e0a3559c5a3e60c722b19e4a67fefff68b82c6",
+"repository": {
+"full_name": "liutao96/skill",
+"id": 1157585123,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "53a3922e59bdc46ce79c6ab7870a40fb42e06ada",
+"repository": {
+"full_name": "1123786563/myskills",
+"id": 1214204230,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "ed32ff7560ba09da589f0b4c16605b0df524c7bc",
+"repository": {
+"full_name": "EzioPeter/codex_skills",
+"id": 1206724395,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "48293a5735ffdfcd2bce0dbab30dd2a65a35d33b",
+"repository": {
+"full_name": "saintgo7/agents-skills",
+"id": 1197131543,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "da1094b128b195e7ad12152ee4ea9e20891e7fad",
+"repository": {
+"full_name": "sekirosevillans-sys/Awesome-AI-Agent-Skills",
+"id": 1237332148,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "0a29344a12264f79a7960212bced33738ba68e97",
+"repository": {
+"full_name": "isabelreinecortes/skills-database",
+"id": 1472304754,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "4ae4a45378d0d9e50978c957211db728950bead9",
+"repository": {
+"full_name": "XIYBHK/claude-skills",
+"id": 1135168260,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "fef5f02a783ee8301025a9b54d33d23f97c25d56",
+"repository": {
+"full_name": "MSTMSAK/news2report",
+"id": 1286972998,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "21b2670c41ec35e3658dccc7fd120740f4d1fd6a",
+"repository": {
+"full_name": "jsoehner/skills-backup",
+"id": 1335444512,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "4e12ccc752c925f0eddd944c7c6594ef54a63157",
+"repository": {
+"full_name": "Pans0020/opencode-skills",
+"id": 1222209633,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "bac9f32cc171dec102bbfd5b4d44ccc6399e6fa0",
+"repository": {
+"full_name": "Eryc123Y/personal-skills",
+"id": 1281481383,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "de230fd3aacfca60cb0bbad95338a830a1294d38",
+"repository": {
+"full_name": "Jack5316/Skills_Snapshot",
+"id": 1186989707,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "6af26c51f8f722f104977763aee62c726b97feea",
+"repository": {
+"full_name": "zeroix07/mcp-skill-agent",
+"id": 1254063379,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "5b27d0fe260424d0c703220500249ec3fb231678",
+"repository": {
+"full_name": "MalakaKahingalage/agnet-skill-repo",
+"id": 1209427484,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "881fe06f2a4628f04fca9af92f12f9fcc85b42dd",
+"repository": {
+"full_name": "joelazar/skills",
+"id": 1332102503,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "cb69c9154c870a1a18bb348b51fd2ed6eb681225",
+"repository": {
+"full_name": "drpedapati/sciclaw-skills",
+"id": 1158708838,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "0bdaff6fcb34dfbbc9898ad150d1dfd30dbb66c6",
+"repository": {
+"full_name": "HalseyYang/Skills-HY",
+"id": 1299056999,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "5d052fddac46e3d43d481b696b9a4d8cf38d259d",
+"repository": {
+"full_name": "SkyFragments/skills",
+"id": 1469893454,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "9060cf7015cf906174dc758a27ce694b40728d34",
+"repository": {
+"full_name": "angri450/Nong.Toolkit.Net",
+"id": 1254852555,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "8ad89d15c972348ddb3b1d91c6dc57ee8b626267",
+"repository": {
+"full_name": "xianiax02/xian-codex-skills",
+"id": 1319784707,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "459817c013d4656e4a8f175b7365cab8aac52aa7",
+"repository": {
+"full_name": "AngelP17/ai-agent-skills",
+"id": 1208115595,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "1839ec3b7da55694edecb45b17fab5f4f13d8a74",
+"repository": {
+"full_name": "spenchey/ClaudeSkills",
+"id": 1135979880,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "f2be67e8de4fd7bfe36cddcd96962b2906f0b646",
+"repository": {
+"full_name": "alanliuyes/openclaw-skills",
+"id": 1198577527,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "0147305b2405d3e74d347ff4c7e721fcf8984dda",
+"repository": {
+"full_name": "Fluff421/custom-claude-skills",
+"id": 1332660881,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "8fdb875a85e3b8acf66bca6f46b80477bcddb2c5",
+"repository": {
+"full_name": "Ive-Everywhere/eluu-skills",
+"id": 1250572966,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "4eb17754179847433a8ac2c4298a13cb246b88a8",
+"repository": {
+"full_name": "wanikhawar/skills",
+"id": 1350823865,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "02ed1ee66f74f89c16f1c2327b59135b1ca44b72",
+"repository": {
+"full_name": "gzcls/piweb-system-skills",
+"id": 1323027428,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "d10d36506d599ae1ebf056e834481ce9ffd82ec2",
+"repository": {
+"full_name": "Richard0901/SKILL-warehouse",
+"id": 1169067327,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "73c88be8fe28453227032b066bfe03959ee58ef6",
+"repository": {
+"full_name": "Kibertum/tausik-skills",
+"id": 1204259758,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "abf2a4a9f4edb1be197c5d04fbc4f0d836ef8d83",
+"repository": {
+"full_name": "jpoindexter/theft-kit",
+"id": 1238449435,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "098cdf88ff4b9c07283e28eb210d33a3530a7b7c",
+"repository": {
+"full_name": "laurentHYZ/skills",
+"id": 1451409514,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "2c2b1c9d4979e8a15769ed4cc3fd3415ffe881e6",
+"repository": {
+"full_name": "hewliyang/kimi-skills",
+"id": 1155128685,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/fpdf2-cjk-pdf-generation/SKILL.md",
+"sha": "286395e609d6c8b7f26679e94627020580a1d56c",
+"repository": {
+"full_name": "Lucien-1127/strata-skill",
+"id": 1291017885,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "325be93c69c3f0dd88fef1aa8284cc4a4465f8ee",
+"repository": {
+"full_name": "ArroganceG/trae_skills_backup",
+"id": 1195800132,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "fa5d58b14d490a22867335b69d65e4db20642f4e",
+"repository": {
+"full_name": "novvoo/my-openclaw-skills",
+"id": 1209315544,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "dd1721e9df3e1342575534dcacc57e372a4873ef",
+"repository": {
+"full_name": "HAR5HA-7663/Claude-Skills",
+"id": 1189966638,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "3af149bc7dffbc9280297a9924e3e3738d7b45f1",
+"repository": {
+"full_name": "Asunazzz123/skills",
+"id": 1281957933,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "2a9822d888976dfabf50bcc92154e5c8c6fe33a1",
+"repository": {
+"full_name": "snqb/my-skills",
+"id": 1160230358,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "4cc5af9e8309db61cdec3d14c980625861618fe2",
+"repository": {
+"full_name": "diegofornalha/document-skills",
+"id": 1127982848,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "c82570d343ffc4f639b633ff3085d682dffc8a3a",
+"repository": {
+"full_name": "cookeyholder/using-ai-skills",
+"id": 1188240491,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "b85a59ef7844be1235f8447bf49f89f7f1cebb3a",
+"repository": {
+"full_name": "subhankarsarkar840/skills",
+"id": 1336405458,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "421657d3a3a788c957a0efc058b9152fbcc6d019",
+"repository": {
+"full_name": "KYAANahma6464938/kian-ai-aii",
+"id": 1452598486,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "e54eeb288a092fa176796ae633d8b0f4daada4b5",
+"repository": {
+"full_name": "hackjpn/claude-skills",
+"id": 1180517924,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "2af56e19dc3b557ca8fbcb49c4682457b429390c",
+"repository": {
+"full_name": "Buluhanke/hermes-config-2026-05",
+"id": 1253144857,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "74589fe51ab1d644311c3f72543dafee7c624c3b",
+"repository": {
+"full_name": "findbene/skills",
+"id": 1235420467,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "5a1ed9d207b61fcf9b78314d97cfb294a9063ede",
+"repository": {
+"full_name": "davidanthonyn/agent-skills",
+"id": 1334419948,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "324a4e2199d960ad3c9fb504c4295f9f073b1194",
+"repository": {
+"full_name": "lemos1235/skills",
+"id": 1179886308,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "2ac6407134b3ba9ad3e7d9aa463b9571c835cc19",
+"repository": {
+"full_name": "love-xuexi/myskills",
+"id": 1294997103,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/SKILL.md",
+"sha": "f8a6410ee46228db41cc404f98de0d082be0a201",
+"repository": {
+"full_name": "AarnavBaddam/skills",
+"id": 1318563607,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "pdf/pdf-page-remover/SKILL.md",
+"sha": "73a189541c432a8ff1b728415ff0030d4e309394",
+"repository": {
+"full_name": "AlphaCfter/pai-skillsd",
+"id": 1227210937,
+"fork": false
+}
+}
+]
+}
+},
+{
+"source": "design-e2e-pdf-c",
+"q": "filename:SKILL.md path:skills/pdf",
+"page": 2,
+"status": 200,
+"headers": {
+"X-Ratelimit-Limit": "10",
+"X-Ratelimit-Remaining": "7",
+"X-Ratelimit-Reset": "1796829220",
+"X-Ratelimit-Resource": "code_search",
+"X-Ratelimit-Used": "3"
+},
+"body": {
+"total_count": 568,
+"incomplete_results": false,
+"items": [
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "cb69c9154c870a1a18bb348b51fd2ed6eb681225",
+"repository": {
+"full_name": "sciclaw/sciclaw",
+"id": 1164134861,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "141c95dce90f3f43c463caac3dcb12ecadbd7a34",
+"repository": {
+"full_name": "stanfish06/skillquarium",
+"id": 1263963743,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "f37bd057ff1c5cef893505348df183ac333f86e3",
+"repository": {
+"full_name": "openxjarvis/openclawion",
+"id": 1143437895,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "39d8be09ec2eab0eeb74d61aa16736e0a0798778",
+"repository": {
+"full_name": "PaulRBerg/dot-agents",
+"id": 1141851817,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "3b11df280544ee5ef4cc4fdcf8894ba27d1284e9",
+"repository": {
+"full_name": "DavydenkoGr/AFTER",
+"id": 1274266005,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "decb4a8f4c7dc561e6b94fd64867baec946319f8",
+"repository": {
+"full_name": "AndyChion/ClikOn-Agent",
+"id": 1175846904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "decb4a8f4c7dc561e6b94fd64867baec946319f8",
+"repository": {
+"full_name": "YW1975/Margay",
+"id": 1153569303,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/skills/pdf/SKILL.md",
+"sha": "e7f28396c1be8abd0bd3a5b64c6887978a0b5d22",
+"repository": {
+"full_name": "w31r4/OfficeKit",
+"id": 1296385766,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "f9a38681328091c47b1af43114b2d009ef1b05b8",
+"repository": {
+"full_name": "thechandanbhagat/claude-skills",
+"id": 1139624713,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "2c2b1c9d4979e8a15769ed4cc3fd3415ffe881e6",
+"repository": {
+"full_name": "aresbit/OpenMateCode",
+"id": 1149426539,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "44704285ae0c18ada624a54fe8e6e51778af44b4",
+"repository": {
+"full_name": "vigneshm1995personal/afinar",
+"id": 1403767486,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "SKILLs/pdf/SKILL.md",
+"sha": "ed441169bb57f28187ae0b0b886f34248593925a",
+"repository": {
+"full_name": "sixtycat2000-ctrl/LobsterAI-Web",
+"id": 1176319581,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "9c4e96ada59aa16a15984f315fed2de5665cffed",
+"repository": {
+"full_name": "Zorahm/AgentChat",
+"id": 1242744634,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "ac2160e3ebe180ae579c157e0c02914494ea4728",
+"repository": {
+"full_name": "stonegiantstudio/skills",
+"id": 1251635133,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "78e5a14b937fbb759fe7cbfa01895349f0f81730",
+"repository": {
+"full_name": "Zakarialabib/opencode",
+"id": 1226704055,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "d3e046a5ae107a6cb23cfb16c219837094ab35d3",
+"repository": {
+"full_name": "devopsabcs-engineering/agentic-accelerator-framework",
+"id": 1186580585,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "f6a22ddf88fdc7e7b7603f4c9064cc51bd930ad9",
+"repository": {
+"full_name": "AxelMrak/ai",
+"id": 1136520607,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "cce2be920a70ef77ac9005f5ed781b9bdb9a8880",
+"repository": {
+"full_name": "nstung463/kimi-agent-skills",
+"id": 1329481238,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "63bd506624f99e94a9f791e4814f04dd0e334fa0",
+"repository": {
+"full_name": "beast-ofcourse/atom-lite",
+"id": 1445220051,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "4413eb2d50744d117a9a46f050516e14eb22ea60",
+"repository": {
+"full_name": "xinxingruji/Daemon-Agent",
+"id": 1237698631,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "6168c601d7214c7e416385c037cc3ce7d62672cc",
+"repository": {
+"full_name": "nano-step/skill-manager",
+"id": 1150211867,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "373f0c514ce660450689b88cdebd885dcf938c05",
+"repository": {
+"full_name": "contrueCT/mira",
+"id": 1404600322,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "db714d908d408d5f0805b86f97d1088fcb6f24cf",
+"repository": {
+"full_name": "arijumadi/mcp-chat",
+"id": 1442730416,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "0d5843f328ad83b8307a1c62e3f34398177b7d5f",
+"repository": {
+"full_name": "Crumbgrabber/llm_system_template_agents_skills_patterns_tools_prompts",
+"id": 1124265250,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "decb4a8f4c7dc561e6b94fd64867baec946319f8",
+"repository": {
+"full_name": "vibery-studio/templates",
+"id": 1120602834,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "4e7fa2b19b7a66a8cb58ce6b9813655402412448",
+"repository": {
+"full_name": "hp0912/wechat-robot-skills",
+"id": 1175051732,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "decb4a8f4c7dc561e6b94fd64867baec946319f8",
+"repository": {
+"full_name": "uptonking/aionui-office",
+"id": 1116305918,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "1fae80c483aefef753e848bb8fb0ee45bbaac483",
+"repository": {
+"full_name": "artgaurav16420-oss/Mega-Skills",
+"id": 1227056844,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "5ac6210cf2c0cb90ba7161443bf538c7a6948a69",
+"repository": {
+"full_name": "gesmith0606/claude-config-public",
+"id": 1329278958,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2",
+"repository": {
+"full_name": "bassiounix/pi-office-skills",
+"id": 1458350745,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "579d581686a5ed98563a0eb4210e709ed55d54e3",
+"repository": {
+"full_name": "LXAgents-Skills/shared-instruction",
+"id": 1453519296,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "1603c583cfdf1106b5ba03eec636a206467501e0",
+"repository": {
+"full_name": "Timacrypt/antigravity2-starter-pack",
+"id": 1395460740,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "4e0662ff45b310a25b081da49c20375cd3befe4a",
+"repository": {
+"full_name": "changer-changer/PilotDeck-Verified-Subtasks",
+"id": 1365943312,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "f6a22ddf88fdc7e7b7603f4c9064cc51bd930ad9",
+"repository": {
+"full_name": "lips85/antigravity-skills-bootstrap",
+"id": 1134715491,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "d43b2b04590f4df71c1e4eece9818c1d978b5d19",
+"repository": {
+"full_name": "ai-ecoverse/skills",
+"id": 1189413661,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "4d9d85f431c2d776a43dae00c90d9485c4240d7a",
+"repository": {
+"full_name": "yunaamelia/apex-fast",
+"id": 1162598636,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "19ec85e6292099b4def881121142f4bce2903dbb",
+"repository": {
+"full_name": "EmbeddedLLM/nice-skills",
+"id": 1431212223,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "f12065206d2e2728245dce4252b1424b4c30c305",
+"repository": {
+"full_name": "ChitoLabs/ai-skill-pack",
+"id": 1245136999,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "f87bfc8d1d0ebbd76bac957743170ca7f241dd92",
+"repository": {
+"full_name": "sanghyunna/readable-studio",
+"id": 1342779066,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "073f653cc9f5beeab1a735772a1076500e8724c2",
+"repository": {
+"full_name": "bos-hieu/agent-skills",
+"id": 1183113273,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "8ad89d15c972348ddb3b1d91c6dc57ee8b626267",
+"repository": {
+"full_name": "KaustubhLall/agent-toolkit",
+"id": 1380413277,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "SKILLs/pdf/SKILL.md",
+"sha": "ed441169bb57f28187ae0b0b886f34248593925a",
+"repository": {
+"full_name": "wtgoku-create/PopiStudio",
+"id": 1237391412,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "SKILLs/pdf/SKILL.md",
+"sha": "ed441169bb57f28187ae0b0b886f34248593925a",
+"repository": {
+"full_name": "e252828/ypaction",
+"id": 1258120113,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "SKILLs/pdf/SKILL.md",
+"sha": "ed441169bb57f28187ae0b0b886f34248593925a",
+"repository": {
+"full_name": "LoD-Dawn/LemonClawDesktop",
+"id": 1211007289,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "8e445bd5e6f368c9101e79c2c71f9fc003f1b5ae",
+"repository": {
+"full_name": "geo-sapiens/coletum-mcp",
+"id": 1398710744,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "9e9eeba075a17350fe5177841b6e25147ea7c5cb",
+"repository": {
+"full_name": "runcell-ai/skills",
+"id": 1439093564,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "9a3ae6c4680a94f899091cca85c7e6d8a28078a5",
+"repository": {
+"full_name": "4yuying/Cyrene-Agent-Mac",
+"id": 1342951286,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "a7ed47fd49471a99f57b7105559c19d874f17c43",
+"repository": {
+"full_name": "Chirag-kalsariya/coworker-skills",
+"id": 1249777389,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "a7e0559c899b47e2768f35b9a2727314b056e7db",
+"repository": {
+"full_name": "redsquad-tech/skills-store",
+"id": 1191653210,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "cce2be920a70ef77ac9005f5ed781b9bdb9a8880",
+"repository": {
+"full_name": "iaa2005/monet-directory",
+"id": 1316475406,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "fd2ddd912dbbbe87192af08e05c16a2e19306f0e",
+"repository": {
+"full_name": "gmifsud/llm-skill-vault",
+"id": 1278200643,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "64b4153b27f2a9f59782376da004c5f914d3f84e",
+"repository": {
+"full_name": "randall-liao/canadian-express-entry-ai-review",
+"id": 1455967229,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "603122bf09811274562a025778266250dc1d5174",
+"repository": {
+"full_name": "QuickerWrite/document-skills",
+"id": 1443650181,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "c401494cfb72ae6305bec6818f67ebc38b20bfde",
+"repository": {
+"full_name": "jitenkr2030/CoupleOps",
+"id": 1151576301,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "0a94f82e1f71595e75ffc12fa56bc354e4f8cb79",
+"repository": {
+"full_name": "EvanLee2004/finance-shared-skills",
+"id": 1323886420,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "abf2a4a9f4edb1be197c5d04fbc4f0d836ef8d83",
+"repository": {
+"full_name": "naiksatyam05-afk/open-design",
+"id": 1236878172,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "454039a033946736c5cc4b2029129f4f7b520b60",
+"repository": {
+"full_name": "romanbharti1/Find-Back-AI",
+"id": 1432875146,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "03cd429d5495bda809e47236f17ea4ed49a78047",
+"repository": {
+"full_name": "benjaleivas/Claude-Code-Workflow",
+"id": 1158823540,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "16870a46d4ba11cc0ccfb28853c67490b2bcc68f",
+"repository": {
+"full_name": "TheRefreshCNFT/gemma-forge",
+"id": 1244901019,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "b151d66845d3e1f66d4d3d8957b1a53d0256fb88",
+"repository": {
+"full_name": "brcampidelli/chimera-skills",
+"id": 1423856492,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "ec8a2fe8e86c67c30648dc8b468a5a5e38763dd5",
+"repository": {
+"full_name": "Thomashighbaugh/Demiurge",
+"id": 1482968427,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "d3e046a5ae107a6cb23cfb16c219837094ab35d3",
+"repository": {
+"full_name": "Ayush-Vish/StudentSync",
+"id": 1197579547,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "d3e046a5ae107a6cb23cfb16c219837094ab35d3",
+"repository": {
+"full_name": "Mist-wu/skills",
+"id": 1204839933,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "fd5d56058f10202e4f50a30bc2906f39696024a1",
+"repository": {
+"full_name": "IagoPrandi/find-ideal-estate",
+"id": 1163514939,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "Skills/pdf/SKILL.md",
+"sha": "8ad89d15c972348ddb3b1d91c6dc57ee8b626267",
+"repository": {
+"full_name": "Neuroca-Inc/Perfect_Prompts",
+"id": 1342763972,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "4084dff68454fd1fba39064ba2313a50ec2aecc4",
+"repository": {
+"full_name": "LZM163126lzm/openakita",
+"id": 1273486130,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "e73caeba9a83e491179514a7a26a7eb68e96edd7",
+"repository": {
+"full_name": "saksham1702/claude-code-from-scratch",
+"id": 1429838748,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "e73caeba9a83e491179514a7a26a7eb68e96edd7",
+"repository": {
+"full_name": "palladius/arneis",
+"id": 1204634774,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "ddbce006f38a52ceea9235aeaaa39cef70da87e3",
+"repository": {
+"full_name": "zty747/my-learn-claude-code",
+"id": 1251896043,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "ddbce006f38a52ceea9235aeaaa39cef70da87e3",
+"repository": {
+"full_name": "Aimozar/learn-cc",
+"id": 1270744299,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "ddbce006f38a52ceea9235aeaaa39cef70da87e3",
+"repository": {
+"full_name": "murshedy2k/https-github.com-shareAI-lab-learn-claude-code",
+"id": 1251965545,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "244a7002a14361d8d85258d85ba2f22f69043df8",
+"repository": {
+"full_name": "Kariimc/my-skills",
+"id": 161849349,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "Skills/pdf/pdf_skill/SKILL.md",
+"sha": "8ad89d15c972348ddb3b1d91c6dc57ee8b626267",
+"repository": {
+"full_name": "Neuroca-Inc/Perfect_Prompts",
+"id": 1342763972,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "8b1dcdf534f11758883ba855a72ef7b2456d520d",
+"repository": {
+"full_name": "admininistrator/Scarlet",
+"id": 1363596302,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "12d7e637b3ac17c33889b16e24b47e3c5c7867ac",
+"repository": {
+"full_name": "Joyooosama/dsh-skills-for-forensics",
+"id": 1410171905,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "55d10eacaf90cb0fe373fd173c01d6c3e9a2cf40",
+"repository": {
+"full_name": "Joyooosama/skills-",
+"id": 1220021856,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "7dc53a1bce439960c4e83fa99825c2c54b3a33d7",
+"repository": {
+"full_name": "pcone/pi-config",
+"id": 1300097329,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "567988c43c9d3e9df687136701fac4e43951b26d",
+"repository": {
+"full_name": "YPCJ/troubleshooting_agent",
+"id": 1318126744,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "Skills/pdf/SKILL.md",
+"sha": "d3e046a5ae107a6cb23cfb16c219837094ab35d3",
+"repository": {
+"full_name": "xingzai9/JChatMind-python",
+"id": 1179414387,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "c7521400adaad097eba45600934bdfb0c2623430",
+"repository": {
+"full_name": "abdou-da0wew/zcode-skills",
+"id": 1438312466,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "a021bc941794d867cd0176e11023dc6fca0c55ea",
+"repository": {
+"full_name": "devadathdev/Native-skills",
+"id": 1368708495,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "d9263acb630fdfa3cac03a831c68f13839b42c0c",
+"repository": {
+"full_name": "retsimx/opencode-agents",
+"id": 1258847675,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "4106d71b1394649a452ece3fbd73fe610effedda",
+"repository": {
+"full_name": "oma-home/ohmyagent-skills-hub",
+"id": 1273430286,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "SKILLS/pdf/SKILL.md",
+"sha": "f6a22ddf88fdc7e7b7603f4c9064cc51bd930ad9",
+"repository": {
+"full_name": "safecloudmx/lactamap",
+"id": 1167964189,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "09857c4527bce274cf131fd9d6e99f630d4af209",
+"repository": {
+"full_name": "smnshzh/taskmanager",
+"id": 1277750290,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "f6a22ddf88fdc7e7b7603f4c9064cc51bd930ad9",
+"repository": {
+"full_name": "C-Jay69/HYDRASCRAPE_GPT5.2_CODEX_STITCH",
+"id": 1139990396,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "f6a22ddf88fdc7e7b7603f4c9064cc51bd930ad9",
+"repository": {
+"full_name": "huyansheng3/ppt-skills",
+"id": 1169310397,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "cce2be920a70ef77ac9005f5ed781b9bdb9a8880",
+"repository": {
+"full_name": "Greenplumwine/kimi-skills",
+"id": 1225346709,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "a37887efc77f304a7110bf4b01ef654f24be0afe",
+"repository": {
+"full_name": "spoonyc/claude-science-skills",
+"id": 1305938654,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "7d3ea0c303bfc4b5a3a8acf6265eb9cdd78cbdd1",
+"repository": {
+"full_name": "EstherSlabbert/skill-manifest-testing",
+"id": 1250063965,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "d3e046a5ae107a6cb23cfb16c219837094ab35d3",
+"repository": {
+"full_name": "meisijiya/myEggeggAgentTeam",
+"id": 1272483924,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "fd5d56058f10202e4f50a30bc2906f39696024a1",
+"repository": {
+"full_name": "Bhawikgolchha/CA",
+"id": 1285659704,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "fd5d56058f10202e4f50a30bc2906f39696024a1",
+"repository": {
+"full_name": "IagoPrandi/hackanation-u-estate",
+"id": 1222074291,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "fd5d56058f10202e4f50a30bc2906f39696024a1",
+"repository": {
+"full_name": "IagoPrandi/solana-u-estate",
+"id": 1231512201,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "e73caeba9a83e491179514a7a26a7eb68e96edd7",
+"repository": {
+"full_name": "kunalbavdhane9922/testrepo",
+"id": 1326678962,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "e73caeba9a83e491179514a7a26a7eb68e96edd7",
+"repository": {
+"full_name": "Kriyo-CC/S-Agent",
+"id": 1234617807,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "b3ccef50485d061da726de0362ebe92836c309b4",
+"repository": {
+"full_name": "IbraDecode/ibra-agent-mod",
+"id": 1449192637,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "ddbce006f38a52ceea9235aeaaa39cef70da87e3",
+"repository": {
+"full_name": "79rose/mini-claude-code",
+"id": 1221706295,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "a37887efc77f304a7110bf4b01ef654f24be0afe",
+"repository": {
+"full_name": "greenhushaoqi-lang/stoc",
+"id": 1269091259,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/pdf/SKILL.md",
+"sha": "529f680412d23f903929bb0dbd318641f0425f76",
+"repository": {
+"full_name": "MrTrigger/claude",
+"id": 1131683239,
+"fork": false
+}
+}
+]
+}
+},
+{
+"source": "design-e2e-research-a",
+"q": "filename:SKILL.md path:skills/research",
+"page": 1,
+"status": 200,
+"headers": {
+"X-Ratelimit-Limit": "10",
+"X-Ratelimit-Remaining": "6",
+"X-Ratelimit-Reset": "1796829220",
+"X-Ratelimit-Resource": "code_search",
+"X-Ratelimit-Used": "4"
+},
+"body": {
+"total_count": 2800,
+"incomplete_results": false,
+"items": [
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "a6acffe5013d46ed606894239e72a2aef4d21bc4",
+"repository": {
+"full_name": "yologdev/yoyo-evolve",
+"id": 1169620429,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "7069c5fc20bbdd5eea8690272f59732774dcf6f0",
+"repository": {
+"full_name": "LeoYeAI/agent-master-skills",
+"id": 1170326509,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "84089dd4e3250fbc8cd203bb33a83a88b4f7611f",
+"repository": {
+"full_name": "JuliusBrussee/cavekit",
+"id": 1182025682,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "665d38a20537207a0d58bd02e8013e01b45270b8",
+"repository": {
+"full_name": "SethGammon/Citadel",
+"id": 1186905400,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "c3eb93ecf78615c4100791795ad25768a15586f2",
+"repository": {
+"full_name": "andrew-shwetzer/career-ops-plugin-do-not-fork-currently-updating-v2-",
+"id": 1202496880,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "56d4766e92be9c952692570834648750bda7a9b7",
+"repository": {
+"full_name": "sundial-org/awesome-openclaw-skills",
+"id": 1147061312,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/automation/SKILL.md",
+"sha": "85b1d591e7dbecaf254c7aff95358f5728603eec",
+"repository": {
+"full_name": "wentorai/research-plugins",
+"id": 1176911757,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "e8c5e938ed1ed0d0d3c9a0c5eadfef4e4ef4a9a3",
+"repository": {
+"full_name": "boshu2/agentops",
+"id": 1090518613,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/methodology/SKILL.md",
+"sha": "00e8be9ad601dae1c33cea62c1a22e095ea56a1e",
+"repository": {
+"full_name": "wentorai/research-plugins",
+"id": 1176911757,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "7263a8c0c4bfb0a5e0abc44edda9577d9227809d",
+"repository": {
+"full_name": "omer-metin/skills-for-antigravity",
+"id": 1139862645,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/research/SKILL.md",
+"sha": "3b38409cb0b12b1f67c5adffb9894f2db54f04d1",
+"repository": {
+"full_name": "notque/vexjoy-agent",
+"id": 1184844109,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "25ae43ec6b810987f89c191de0f22103187cd8a9",
+"repository": {
+"full_name": "OutThisLife/brooklyn-skills",
+"id": 1309465128,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "02e21a64b9d676912faa321ea67964c30edd8257",
+"repository": {
+"full_name": "danjdewhurst/story-skills",
+"id": 1156623863,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "8d59a017f786b90b2d8a87c58ea3578000e40d4b",
+"repository": {
+"full_name": "Joonghyun-Lee-Frieren/oh-my-antigravity",
+"id": 1163789618,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/arxiv/SKILL.md",
+"sha": "21a8c6b645a3eae4c7136520ca5fe4017aa21de3",
+"repository": {
+"full_name": "graniet/kheish",
+"id": 901720337,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "69aaa0e837187137bc6738cf218bf21c3ee8afde",
+"repository": {
+"full_name": "automagik-si/genie",
+"id": 1030039430,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "ad199793bebfccc05384fa004aef0a74b7666c0a",
+"repository": {
+"full_name": "Encod3d-Sec/TORCH",
+"id": 1300153697,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/llm-wiki/SKILL.md",
+"sha": "63ab029527a7b3d5a6db8df97950d310de5f43e7",
+"repository": {
+"full_name": "graniet/kheish",
+"id": 901720337,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "fc660964418d6124a862cfedba3a78dd554065a4",
+"repository": {
+"full_name": "iha2/superlite",
+"id": 1423614464,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "fc856b3f50b593d8745916c9a4b501dd9ffdce70",
+"repository": {
+"full_name": "elophanto/EloPhanto",
+"id": 1161119993,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/polymarket/SKILL.md",
+"sha": "9093e7435ff6a6dd41b598cb562495dcec268868",
+"repository": {
+"full_name": "graniet/kheish",
+"id": 901720337,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/blogwatcher/SKILL.md",
+"sha": "df7e15a1c02146fb938ced1b525cc898affd0ef9",
+"repository": {
+"full_name": "graniet/kheish",
+"id": 901720337,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "c3b41fc2e296628b371b5d2870ce81e107e8e881",
+"repository": {
+"full_name": "Heuresis/Growth-Operator-Agency",
+"id": 1217700782,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/site-mapping/SKILL.md",
+"sha": "a446888ab02b5f4248126e1c1aecc6d727b34b2e",
+"repository": {
+"full_name": "AtlasOmnia/donna-starter",
+"id": 1324382874,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "84a379f9f8401e1478752202e7f1a24886b582fc",
+"repository": {
+"full_name": "larchanka/manbot",
+"id": 1159573919,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "28e9b2b11df7e44009c6aadee717dc2d073c2eef",
+"repository": {
+"full_name": "hugobowne/show-us-your-agent-skills",
+"id": 1232385284,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "0870b80cb6ca082fd869bc6818e549017634d69b",
+"repository": {
+"full_name": "thoreinstein/gemini-obsidian",
+"id": 1149299750,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/evidence-based-replies/SKILL.md",
+"sha": "42532af2fb0bdb8e186dfc6de71985c347cb6c02",
+"repository": {
+"full_name": "AtlasOmnia/donna-starter",
+"id": 1324382874,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "3c503248b78c98915e86ac7bf2d3e79c3f53ad8a",
+"repository": {
+"full_name": "withqwerty/nutmeg",
+"id": 1191744137,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "60f2050626183311bed7bca5b27bbfe86deecceb",
+"repository": {
+"full_name": "huytran1120/vie-agentic-skills",
+"id": 1437365748,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "1057443229ae20d74568c0baa7d03b6e7e5d813d",
+"repository": {
+"full_name": "jackwener/llm-wiki",
+"id": 1209985295,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/eln/SKILL.md",
+"sha": "28f5e6e472ae4a7dcea90326972ecc24acd5c0e0",
+"repository": {
+"full_name": "jkitchin/knowhow",
+"id": 1106599324,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "e705a27f8932bbcdeed00788206980b8f913a725",
+"repository": {
+"full_name": "grainulation/grainulator",
+"id": 1187897260,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "a72ba8f21a455bc94939af44fa72c367aac70c8d",
+"repository": {
+"full_name": "sswym/oh-my-agent",
+"id": 1169157559,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "2406f7b12e7457fff3a17942cdfa90e6df3f3cc3",
+"repository": {
+"full_name": "griffinhilly/claude-code-synthesis",
+"id": 1190917014,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "97f5c6b17d0730dbc1754ca7a154cfcc93eaee56",
+"repository": {
+"full_name": "jh941213/ADLC-harness",
+"id": 1138701402,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "8adafb12460e1a61dd1c2a870afd1227750455e1",
+"repository": {
+"full_name": "auto-mobile-oss/auto-mobile",
+"id": 1071744484,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "44b1551015e2483dca8ba96d18c5f176bf280a71",
+"repository": {
+"full_name": "cubetribe/ClaudeCode_GodMode-On",
+"id": 1111915429,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "d7a5703a46c3a91868452d234ec83f25689c1b9b",
+"repository": {
+"full_name": "danielmiessler/PAIPlugin",
+"id": 1082904370,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "b69ea4faa2e73b8671e8e0fab9087e83d34fb99c",
+"repository": {
+"full_name": "agenticnotetaking/eidos",
+"id": 1159693811,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "4260f1f64171b89ddd287172cc55d82b7e729e80",
+"repository": {
+"full_name": "baphuongna/pi-crew",
+"id": 1221748791,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "22458e1b7d4d58b162391046fe2256ba1ad625ce",
+"repository": {
+"full_name": "heimeshoff/Agentheim",
+"id": 1220174856,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "5e0e1085121773053c5ee7a4d7145375f21a8d1a",
+"repository": {
+"full_name": "davisxai/operator-knowledge-base",
+"id": 1316486957,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/paper-reading-card/SKILL.md",
+"sha": "2658e4c631385770e9c3415612d590f0bde79b43",
+"repository": {
+"full_name": "UCL-ERL/skills",
+"id": 1287833678,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "4b6ba1ea760cab2a422efc4252a6c62ed4ecf038",
+"repository": {
+"full_name": "tuan3w/obsidian-vault-agent",
+"id": 1187653278,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "8500227160bdf655dcc89cdce51ef718c03b5b2d",
+"repository": {
+"full_name": "dfrysinger/qrspi-plus",
+"id": 1203103894,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "51393a1febfe55360647728810a170e678cf1a2e",
+"repository": {
+"full_name": "unclejobs-ai/second-claude-code",
+"id": 1186398118,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/zai-search/SKILL.md",
+"sha": "427977f7d1036dc638bd059ba83f7347ed44fb4f",
+"repository": {
+"full_name": "jpcaparas/skills",
+"id": 1191258660,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "2be0e6742a816d3c0a70d4ce453587de12a881e5",
+"repository": {
+"full_name": "hyperb1iss/hyperskills",
+"id": 1143609953,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "39d9f491f5a61d21bed2600d4db4c7e35db86406",
+"repository": {
+"full_name": "workspace-dex/open-agent",
+"id": 1210617123,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/seo-analysis/SKILL.md",
+"sha": "df07914f82ba8710bb2fd896b2ad6ba2c5caaaa1",
+"repository": {
+"full_name": "jpcaparas/skills",
+"id": 1191258660,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/materials-databases/SKILL.md",
+"sha": "742d9d41d019578f52d9ce5977b66e5be2c67d32",
+"repository": {
+"full_name": "jkitchin/knowhow",
+"id": 1106599324,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "6e1b58b38c0e292196d54cf1a81e21fe9131b283",
+"repository": {
+"full_name": "mshcheglov1-ux/corporate-waters-ai-agent",
+"id": 1325473104,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/gemini-search/SKILL.md",
+"sha": "15af455675597f325ea93e7e654f05534e9de0db",
+"repository": {
+"full_name": "jpcaparas/skills",
+"id": 1191258660,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "6d5e99e8d4e130bebf4a678f51ef1eeca5859f59",
+"repository": {
+"full_name": "arbazkhan971/godmode",
+"id": 1186185215,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "c139c49f64341be181f353917e1a95ea3fdaaca6",
+"repository": {
+"full_name": "Alex1990/tiny-oss",
+"id": 191402166,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "922959a0aac600c12b212e22a8de45e48a9c9a7e",
+"repository": {
+"full_name": "bmtrnavsky/disciplined-vibe-coding",
+"id": 1369008773,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/arxiv/SKILL.md",
+"sha": "ee0ae7d273d01b218a6ca1177e72a89de81e64e2",
+"repository": {
+"full_name": "raphaelmansuy/edgecrab",
+"id": 1201906097,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/researcher/SKILL.md",
+"sha": "4679bc5401f5766e12b14374c7c23faefe106f3c",
+"repository": {
+"full_name": "DNYoussef/context-cascade",
+"id": 1086496432,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/minimax-search/SKILL.md",
+"sha": "3f2bf61512186402bba6b0c255ccd0b82cfc91bd",
+"repository": {
+"full_name": "jpcaparas/skills",
+"id": 1191258660,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/exa-efficiency/SKILL.md",
+"sha": "b829627f1c697c52db2854ee5613d88083d69e39",
+"repository": {
+"full_name": "jpcaparas/skills",
+"id": 1191258660,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/isitagentready/SKILL.md",
+"sha": "28039ab510301ecd1c181b2af52d85d188cec10e",
+"repository": {
+"full_name": "jpcaparas/skills",
+"id": 1191258660,
+"fork": false
+}
+},
+{
+"name": "skill.md",
+"path": "skills/research/skill.md",
+"sha": "6e392486c12cae8c5a34ca1e06115fc7dab438be",
+"repository": {
+"full_name": "ratacat/claude-skills",
+"id": 1118562559,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "e1637d8c3eb0b7d7e068747c7da26f6c8b92ddb3",
+"repository": {
+"full_name": "MeroZemory/oh-my-droid",
+"id": 1142282775,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "83f9fbc1a5c1cdbe1a283613f7c909712a489765",
+"repository": {
+"full_name": "TheWinci/mimirs",
+"id": 1183737919,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "e977a3cc3b1ed5bf7e5ee7fb18780865ae945295",
+"repository": {
+"full_name": "laithalsaadoon/erpaval",
+"id": 1233351502,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/arxiv/SKILL.md",
+"sha": "bc2bb17516ab314ba36598b50210ef25fa8a7f3e",
+"repository": {
+"full_name": "boltzmannlabs/agent-scientist",
+"id": 1408825017,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "92ea6b194b5ffc30284d52c208c04faa1d94b698",
+"repository": {
+"full_name": "XCode-NLP/KodaSkills",
+"id": 1184199076,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/observability/SKILL.md",
+"sha": "556a0b8d772e2ebc69b280f2b1fe732813317015",
+"repository": {
+"full_name": "DNYoussef/context-cascade",
+"id": 1086496432,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/llm-wiki/SKILL.md",
+"sha": "149a74168fd766d988f03cc6ffccd820d86f824e",
+"repository": {
+"full_name": "boltzmannlabs/agent-scientist",
+"id": 1408825017,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "e9a22ffc2ac1fac9a7c37051414d6d4e86680f1a",
+"repository": {
+"full_name": "dweng0/Mooch",
+"id": 1174714906,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "52d0d6bff265e0d877347363202e42b878e72ef1",
+"repository": {
+"full_name": "griffinwork40/agent-framework",
+"id": 1212731288,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/keenable/SKILL.md",
+"sha": "bfd05ba9565bd7fcbf569f1faef2b5fbc878c2e4",
+"repository": {
+"full_name": "tdimino/minoan-starter-kit",
+"id": 1126534356,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/polymarket/SKILL.md",
+"sha": "06d8c401d08eefd2b13946cb1a233aece0b866d6",
+"repository": {
+"full_name": "raphaelmansuy/edgecrab",
+"id": 1201906097,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/intent-analyzer/SKILL.md",
+"sha": "dc5fb49f41a4e7aa1e57330ce74be7b402b1c09c",
+"repository": {
+"full_name": "DNYoussef/context-cascade",
+"id": 1086496432,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "041dee2aa25f839ebecbfb36d745c2808fa1a47e",
+"repository": {
+"full_name": "jsegov/shipspec-claude-code-plugin",
+"id": 1131845124,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/channel-discovery/SKILL.md",
+"sha": "1e64ce66c24685e68a5a5432b2e417a929516b7f",
+"repository": {
+"full_name": "superamped/ai-marketing-skills",
+"id": 1164016879,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/firecrawl/SKILL.md",
+"sha": "b7f1d3264d3145151551c7247ce7ee4e6d2a05bc",
+"repository": {
+"full_name": "tdimino/minoan-starter-kit",
+"id": 1126534356,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "0708bf11df8a0347321761160f9a16bb2c030734",
+"repository": {
+"full_name": "KeiSeiLab/KeiSeiKit",
+"id": 1221359141,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "cbda3aaced4b2583334cd7a35615e30176399613",
+"repository": {
+"full_name": "helderberto/agent-skills",
+"id": 1157003665,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/firecrawl-efficiency/SKILL.md",
+"sha": "d53b6302bfc3e82933c319958869e184a086a38e",
+"repository": {
+"full_name": "jpcaparas/skills",
+"id": 1191258660,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "b53d96e336b048bc734265e70d9824cbf03a901c",
+"repository": {
+"full_name": "realsigridjin/oh-my-codex",
+"id": 1157297587,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "42b37a8e0b2685bedb58047ba947675d13c753f4",
+"repository": {
+"full_name": "machina-exm/co-founder",
+"id": 1333042685,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/arxiv/SKILL.md",
+"sha": "1cc001174d0c6f26b9d2e89e4f75c9ba30caeee3",
+"repository": {
+"full_name": "nastechresearch/nastech-agent",
+"id": 1329787058,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/exa-search/SKILL.md",
+"sha": "ded600f0d161afe37a49fdbd0b3ff933be4b64a5",
+"repository": {
+"full_name": "tdimino/minoan-starter-kit",
+"id": 1126534356,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/omnisearch/SKILL.md",
+"sha": "aa070af80b5184bf3993d892d9010f0340784ae7",
+"repository": {
+"full_name": "tdimino/minoan-starter-kit",
+"id": 1126534356,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "c1e9a9d62026c553bfc302c80fe8e6fc43c5a678",
+"repository": {
+"full_name": "fortunto2/solo-factory",
+"id": 1153907180,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "501ecdaa6bec10f8301e093b5a69680e3461e7a6",
+"repository": {
+"full_name": "aethrox/doctrine",
+"id": 1328879530,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "3129db39a9d9017f9b05374bea258f9d56543e0a",
+"repository": {
+"full_name": "fodelf/YoungAi",
+"id": 1409482860,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "4b9027d315e5d7cf652c991ed1dce7587b3ae8b1",
+"repository": {
+"full_name": "agno-agi/context",
+"id": 1268147774,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "Skills/Research/industry-media-research/SKILL.md",
+"sha": "3a3e35f152ed97a4edf4fb116c024263f28fdab2",
+"repository": {
+"full_name": "chuwu57/Chuwu-PR-OS",
+"id": 1266304094,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/openplanter/SKILL.md",
+"sha": "9e907bd0e264c23983660736e822fc347980f52d",
+"repository": {
+"full_name": "tdimino/minoan-starter-kit",
+"id": 1126534356,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "853915685b8a30c4f28b8ff69f654142185206a2",
+"repository": {
+"full_name": "ignromanov/llm-obsidian-wiki",
+"id": 1208149712,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "b899a52f33ada581460441d553cdd0d35c7c7197",
+"repository": {
+"full_name": "sinhoneyy/master-skills",
+"id": 1267210342,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "f9f8bad8eb7ab3e6081367cd8231ed6f68134af7",
+"repository": {
+"full_name": "yarikleto/claude-teacher-plugin",
+"id": 1181857411,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "a31347bfd0c797565e2b5215a2dd7a692372b908",
+"repository": {
+"full_name": "ggombee/code-forge",
+"id": 1158350025,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "7bf6c8b5abc8c250a29c638cff462baf12ddcfff",
+"repository": {
+"full_name": "ai-mindset-org/s26-lab",
+"id": 1310187403,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "3811b58556fbf02ba4e954b121f96ec8fcd9ff86",
+"repository": {
+"full_name": "bish-x/claude-bishx",
+"id": 1157811805,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "c3e827168fb87a3cae6e7b3caba4f8bb0026a9ce",
+"repository": {
+"full_name": "hishamkaram/claude-code-router",
+"id": 1293746312,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/arxiv/SKILL.md",
+"sha": "d26eddb420ef1e2e1b0bbba1115f42f555a7e37b",
+"repository": {
+"full_name": "igniteenow/robo",
+"id": 1381968785,
+"fork": false
+}
+}
+]
+}
+},
+{
+"source": "design-e2e-research-b",
+"q": "filename:SKILL.md path:research",
+"page": 1,
+"status": 200,
+"headers": {
+"X-Ratelimit-Limit": "10",
+"X-Ratelimit-Remaining": "5",
+"X-Ratelimit-Reset": "1796829220",
+"X-Ratelimit-Resource": "code_search",
+"X-Ratelimit-Used": "5"
+},
+"body": {
+"total_count": 3904,
+"incomplete_results": false,
+"items": [
+{
+"name": "SKILL.md",
+"path": "research/site-audit/SKILL.md",
+"sha": "c45aabae181ad4920d0c9d03dd37129ec5805d12",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/cve-lookup/SKILL.md",
+"sha": "debba6d0e5459614a517668c3e4d3630a90a40f0",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/web-scraper/SKILL.md",
+"sha": "8d97d468198af0a88ae4502d6f0add756d286be7",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/trend-spotter/SKILL.md",
+"sha": "7fb65ba7837845ca55e0b80e0a6394070082fe81",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/lead-research/SKILL.md",
+"sha": "abf76d7953f25bbf8a3f9b498f5a455003807851",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/serp-analysis/SKILL.md",
+"sha": "e484855e64198073d82491cbb52ee0e88493ae2b",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/event-tracker/SKILL.md",
+"sha": "bf34141630999ae9cfd9485731ba85cade8d8cb1",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/wechat-search/SKILL.md",
+"sha": "05b148103e0db1af5df698a96c186fcb9e87ac23",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/kol-discovery/SKILL.md",
+"sha": "37da894c44f1ce7e81f8e3f79d53667aaabe03e6",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/weibo-research/SKILL.md",
+"sha": "bef7e20da8d85274e0cfc20a02d04a9a0733ecc6",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/weather-lookup/SKILL.md",
+"sha": "18f3421c20606f7ba8ec58784ad05e31d649d827",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/flight-tracker/SKILL.md",
+"sha": "9d88b58a29fdcf1603b99139fa1b459ac5a153bb",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/crisis-monitor/SKILL.md",
+"sha": "fef835190a0ad559d2aa3cd8927b47bd158b2dc4",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/topic-deep-dive/SKILL.md",
+"sha": "56c97469813157c21ab2b48797a1d9497e6e25e8",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/tiktok-research/SKILL.md",
+"sha": "028c5d4560c7dfd0743dd8e51b6a899cd68107a0",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/talent-sourcing/SKILL.md",
+"sha": "03def453b08b609900bc1adac7a796d91d0eeb78",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/website-monitor/SKILL.md",
+"sha": "3343ceb8e59ac9c74b2c5d2dfe08f393cd38890a",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/url-to-markdown/SKILL.md",
+"sha": "3c7d922d40ba966a5016b0bfa0d969dea2d547f9",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/data-enrichment/SKILL.md",
+"sha": "14d0dd23b69c8d73d325905d9498e74b8c9d1bbd",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/document-parser/SKILL.md",
+"sha": "e29681a436a549c57a51129248acfba5c9bba93d",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/market-research/SKILL.md",
+"sha": "4809b75916b5bbae72c6fb91b65340c22925f8e4",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/reddit-research/SKILL.md",
+"sha": "4a53ec16e5ee92815cfc4c4271e31eadd99faa36",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/email-validator/SKILL.md",
+"sha": "f0f4d191aa799b8627d608f8e6847e226c7e0166",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/domain-analyzer/SKILL.md",
+"sha": "f906f5f5040d2f23f146b46b17713f98386b4c9c",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/news-aggregator/SKILL.md",
+"sha": "5a31a625575add68528dbaa34a5c6a04c4971e3e",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/douyin-research/SKILL.md",
+"sha": "e7a070e0da037139013352ce11372d4abfa19766",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/hashtag-tracker/SKILL.md",
+"sha": "419383c517ac9f9e347be22443b37470a6c9b42d",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/outreach-builder/SKILL.md",
+"sha": "b1111c8d576acd9d93ee145bcfa4128d16e79eeb",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/pr-media-monitor/SKILL.md",
+"sha": "3f5024e1a0e43b7ce8b98a3708e5b4fc55980067",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/youtube-research/SKILL.md",
+"sha": "661635aab9d6e7f9ac92597f3039e3c88b29da55",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/brand-monitoring/SKILL.md",
+"sha": "2ed960416c35a62e5a8e805cc00d930588d67a23",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/social-listening/SKILL.md",
+"sha": "8b1559afb62480a6fbe13be18e49e802ebf7e09f",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/content-ideation/SKILL.md",
+"sha": "a3b3702eead0299b6323bc34ab753fc784d87946",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/podcast-research/SKILL.md",
+"sha": "1635a4986d28f75210ca60ef57b4a961b7816393",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/startup-research/SKILL.md",
+"sha": "6cf3248a461f22ca02ba57efd447539cecb4a3da",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/academic-research/SKILL.md",
+"sha": "9ffda98f320dbbf2feeede76cc4ffac64f8573ee",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/review-aggregator/SKILL.md",
+"sha": "33cbcaf6cd813b6e2faf87e64a5eb2598c33053e",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/audience-research/SKILL.md",
+"sha": "6d8a3e56b6eaf575ebe0a3db7573578dc8cba261",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/seo-content-brief/SKILL.md",
+"sha": "09a02c08b04deebd087ab8cc227ddaed6dd155c9",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/linkedin-research/SKILL.md",
+"sha": "d5c5577382713a01d7ce6f9199dd3b2190e8a56a",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/content-translator/SKILL.md",
+"sha": "dbc3489500583162fe742bc47d1724fa10df0408",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/wechat-mp-research/SKILL.md",
+"sha": "1dbe2a51cb6ea400f097915190c3209beeef9d6b",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/competitor-monitor/SKILL.md",
+"sha": "4868a38eb25528ac47a11838e7e52c63f5099b9d",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/instagram-research/SKILL.md",
+"sha": "b7060b7617fd4cd77394976f0d9906f5ac14c714",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/exa-similar-finder/SKILL.md",
+"sha": "5b40024ec06128b0c097553136e90071308dfb39",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/youtube-transcript/SKILL.md",
+"sha": "284095c5e95165f0580c05150989d6cdedb5f7cc",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/company-enrichment/SKILL.md",
+"sha": "c9553408f01488863b690131834fb1a2d374bd83",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/sales-intelligence/SKILL.md",
+"sha": "1ce2d7223a5e8f1e99a5c82e0c84b588bfa2a59e",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/screenshot-capture/SKILL.md",
+"sha": "b4963838bccdd3ef64c9022a749a3aaf2ae91066",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/industry-landscape/SKILL.md",
+"sha": "b75ade4325192d159f5f7f4dc028be2cc6955a3f",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/currency-converter/SKILL.md",
+"sha": "55a765e64d102cc3f1b64af1e4c72b13d8d6c31e",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/community-research/SKILL.md",
+"sha": "9b9055757bc6e021715b7e477d1a0d0817352865",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/sentiment-analyzer/SKILL.md",
+"sha": "0a82b6ba83e393d8cdd3deb5ba7ec8a158a35b45",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/domain-intelligence/SKILL.md",
+"sha": "5b7069068df76b578c82e7ee8b0ed3c3f34d4d09",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/email-outreach-prep/SKILL.md",
+"sha": "2a149e010e4f356673327ae6b1a1517adb05e0ce",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/hiring-intelligence/SKILL.md",
+"sha": "d675a57663a07c079f75e1c99248818f97c6e285",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/content-performance/SKILL.md",
+"sha": "4e6c8ac1460cdbdd5ec688dcecb20b9fd8684d36",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/google-maps-reviews/SKILL.md",
+"sha": "4c207f96c33757fae2d418ec95111827a2d5085a",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/competitive-pricing/SKILL.md",
+"sha": "7717bff8cf21be06a7e60bb5bde3f12a70e64adf",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/multi-source-search/SKILL.md",
+"sha": "8260152f7fef1fdb0f980fed4c22e3cf3b35ffc0",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/newsletter-research/SKILL.md",
+"sha": "1c4cfe42600c969cba3087b444fa6431fbdb9570",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/last30days-research/SKILL.md",
+"sha": "aef4558bf0d1a850420cf6eaafc7d1c860f3ba6f",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/tech-stack-detector/SKILL.md",
+"sha": "b400e38a77ee57d3f306daa752d1e3a69eb63ecc",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/influencer-analytics/SKILL.md",
+"sha": "3830e1eb1ff1cf2a33a5d46c1c3649e971a617c2",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/xiaohongshu-research/SKILL.md",
+"sha": "05d703e0f71cc0ee2a5a70551d4b513010b05488",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/tavily-deep-research/SKILL.md",
+"sha": "6dc31428367bc19ed8287027e8cb1b05e0dd8a4d",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/google-news-research/SKILL.md",
+"sha": "5a2a27f0de94999603dcec98b5ce28bc3b701682",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/twitter-intelligence/SKILL.md",
+"sha": "6c78ee530e4c5c4745164cf2c41e59dd29c4c884",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/product-intelligence/SKILL.md",
+"sha": "73956446aeda7a9bf271a36e381ec53c3e90d184",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/npm-package-research/SKILL.md",
+"sha": "41da1f5235c992335ea28ea284ed482c838126ec",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/partnership-research/SKILL.md",
+"sha": "a44b738e9653b26d2c3ac4108d91adedc9d17f81",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/pricing-page-analyzer/SKILL.md",
+"sha": "6bc6b8c0a8778ee286f75b9734f797cf3c2ea260",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/akta-company-research/SKILL.md",
+"sha": "0b0fb1b7e5bb450c648da7935c88a9f0dca7da00",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/china-social-research/SKILL.md",
+"sha": "4e5c8fed0218f60b75f72bfe574e52a8cdf23757",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/local-market-research/SKILL.md",
+"sha": "2e795401d744407aeb6e0011b55094c68f4cf547",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/social-proof-research/SKILL.md",
+"sha": "e09f61ec9f37ce5d523e28d18e84187e38ec3f06",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/competitor-ad-research/SKILL.md",
+"sha": "12d632691312274054aaa5d59b2b6896fbab77b8",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/apollo-company-research/SKILL.md",
+"sha": "0f2967d454d6e01e0062a16fdd8a63486cff5a4f",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/github-profile-research/SKILL.md",
+"sha": "001dfbc910db38dd7e09b0daa424e9fc91690d5f",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/academic-trend-research/SKILL.md",
+"sha": "2def01ec913729ff949f12256988172788bba342",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/wechat-channels-research/SKILL.md",
+"sha": "03319631321dc602563d5c211d9cef7694ab3c5f",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/product-review-extractor/SKILL.md",
+"sha": "4c189b4090f73ddc5b4b22ea9d0ac7abc88a03b2",
+"repository": {
+"full_name": "sandbaseai/sandbase-skills",
+"id": 1315919904,
+"fork": false
+}
+},
+{
+"name": "R5-review-skill.md",
+"path": "research/R5-review-skill.md",
+"sha": "9a2386318431d8881ea50bebfbd9f85057e9658b",
+"repository": {
+"full_name": "ckryptickunal/OpenDesigner",
+"id": 1383446660,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/serp-analysis/SKILL.md",
+"sha": "6235e5cf201079d6c52566836e7ad97ba617821b",
+"repository": {
+"full_name": "aaron-he-zhu/seo-geo-claude-skills",
+"id": 1282797177,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/keyword-research/SKILL.md",
+"sha": "895619d21ade0350a21bf95360597e663a0908f6",
+"repository": {
+"full_name": "aaron-he-zhu/seo-geo-claude-skills",
+"id": 1282797177,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/competitor-analysis/SKILL.md",
+"sha": "900bd8c7c7a3858d5ee6e208ab16ec8a73f5f403",
+"repository": {
+"full_name": "aaron-he-zhu/seo-geo-claude-skills",
+"id": 1282797177,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/content-gap-analysis/SKILL.md",
+"sha": "a623ffb141daf7f0f0034b6c27c40dee0cb8d7d0",
+"repository": {
+"full_name": "aaron-he-zhu/seo-geo-claude-skills",
+"id": 1282797177,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/library-rag/SKILL.md",
+"sha": "99bf4666a5519d90dfb8c4f236a93dd1fbc79e31",
+"repository": {
+"full_name": "moonlight-lupin/agent-skills",
+"id": 1293924437,
+"fork": false
+}
+},
+{
+"name": "2026-06-15-global-css-skill.md",
+"path": "research/2026-06-15-global-css-skill.md",
+"sha": "28ac6277a3246af5ac2542acada804ee6084f305",
+"repository": {
+"full_name": "equinai/equin",
+"id": 1204079476,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/deep-research/SKILL.md",
+"sha": "17316096dcb79b10b88749b96b60dd2e4952365e",
+"repository": {
+"full_name": "moonlight-lupin/agent-skills",
+"id": 1293924437,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/endpoint-probe/SKILL.md",
+"sha": "a05d2baebcaf91a9277565cc925410d9819d6602",
+"repository": {
+"full_name": "moonlight-lupin/agent-skills",
+"id": 1293924437,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/entity-research/SKILL.md",
+"sha": "98c2e9e6a1e3737d896445fd4ff88fa5890c8bbc",
+"repository": {
+"full_name": "moonlight-lupin/agent-skills",
+"id": 1293924437,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/news-monitoring/SKILL.md",
+"sha": "95c94b7b1b39f16253e3dd249fb52d42de3fdbcf",
+"repository": {
+"full_name": "moonlight-lupin/agent-skills",
+"id": 1293924437,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/notebooklm-mode/SKILL.md",
+"sha": "aee08f13fc8db1152a437ea2ec5b1673486d3722",
+"repository": {
+"full_name": "moonlight-lupin/agent-skills",
+"id": 1293924437,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/people-enrichment/SKILL.md",
+"sha": "5a40ffcdc240af0d101b64e33a801fdd62aeaf3e",
+"repository": {
+"full_name": "moonlight-lupin/agent-skills",
+"id": 1293924437,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/SKILL.md",
+"sha": "b68506c02b71876e5635f347c23f76ba41a1d072",
+"repository": {
+"full_name": "tonyazhuuki/deep-research-skill",
+"id": 1159063677,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/skills/books/SKILL.md",
+"sha": "ed492a3aa3e9143e229a41e2b96d5d0f5027da47",
+"repository": {
+"full_name": "DavidSouther/ailly",
+"id": 700652996,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/SKILL.md",
+"sha": "4a74e45451f2b713cb4c87c0faffc85fd0cea6b9",
+"repository": {
+"full_name": "PracticalSwan/agent-skills",
+"id": 1162812974,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/skills/public/SKILL.md",
+"sha": "93366840ae307dff94d7c9dae1435fa438e9152b",
+"repository": {
+"full_name": "DavidSouther/ailly",
+"id": 700652996,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "research/skills/papers/SKILL.md",
+"sha": "8658528757f08152e4b69ba0e3d56c70eb5ae067",
+"repository": {
+"full_name": "DavidSouther/ailly",
+"id": 700652996,
+"fork": false
+}
+}
+]
+}
+},
+{
+"source": "design-e2e-research-c",
+"q": "filename:SKILL.md path:skills/research",
+"page": 2,
+"status": 200,
+"headers": {
+"X-Ratelimit-Limit": "10",
+"X-Ratelimit-Remaining": "4",
+"X-Ratelimit-Reset": "1796829220",
+"X-Ratelimit-Resource": "code_search",
+"X-Ratelimit-Used": "6"
+},
+"body": {
+"total_count": 2800,
+"incomplete_results": false,
+"items": [
+{
+"name": "SKILL.md",
+"path": "skills/research/llm-wiki/SKILL.md",
+"sha": "8863576accae7c0bad2b8e2e6d99fb4d19b07d6b",
+"repository": {
+"full_name": "Tommy-yw/RunbookHermes",
+"id": 1226278857,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/paper-review/SKILL.md",
+"sha": "04a2350474f12ec2092d4af367d6d0f799e753d5",
+"repository": {
+"full_name": "wentorai/research-plugins",
+"id": 1176911757,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/affiliate-program-search/SKILL.md",
+"sha": "677fd6e8a6408f3c516910d776083b66b1197ed0",
+"repository": {
+"full_name": "Affitor/affiliate-skills",
+"id": 1182683603,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/deep-research/auto-deep-research-guide/SKILL.md",
+"sha": "e4ee298cb26ed9c53e456b5631dfb0495da44c71",
+"repository": {
+"full_name": "wentorai/research-plugins",
+"id": 1176911757,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/deep-research/local-deep-research-guide/SKILL.md",
+"sha": "ee81495b7676aa43fab57a2c9995f20f95ac03f1",
+"repository": {
+"full_name": "wentorai/research-plugins",
+"id": 1176911757,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/external-model-review/SKILL.md",
+"sha": "569f2fec6ea060ce0e501cccb634c6ffdbc384b3",
+"repository": {
+"full_name": "AtlasOmnia/donna-starter",
+"id": 1324382874,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/synthetic-search/SKILL.md",
+"sha": "c084c5d986612eb01ab2bfd92495b6753dee528a",
+"repository": {
+"full_name": "jpcaparas/skills",
+"id": 1191258660,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "e59e4608ce0a2cf70852b64abecbb2d873398bef",
+"repository": {
+"full_name": "emreocell/Praxi-Bot",
+"id": 1448802986,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/research-gap-visualizer/SKILL.md",
+"sha": "6e2018d82eb606870a9d689d588f9982cbcfae54",
+"repository": {
+"full_name": "DNYoussef/context-cascade",
+"id": 1086496432,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "746851c3e1ed6a969c86fdcc05c6e5da8ba96c4d",
+"repository": {
+"full_name": "kju4q/q-claude-skills",
+"id": 1183191823,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "60f2050626183311bed7bca5b27bbfe86deecceb",
+"repository": {
+"full_name": "huytran1120/vietnam-agentic-skills",
+"id": 1432325553,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "5e121cbd2f73c8ab7fca5d83ad6e0455ed7f3964",
+"repository": {
+"full_name": "anudeeps28/claude-code-harness",
+"id": 1211542135,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "01a9f27ded96f2b215e23473d24222b9da88e1be",
+"repository": {
+"full_name": "seokan-jeong/team-shinchan",
+"id": 1148446808,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "e76198178b80246f5055008a4d2055d0e3e51c0f",
+"repository": {
+"full_name": "diogenes-project/diogenes",
+"id": 1196514332,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "0bd0b31f1706ca783cb9263f35daa95233dd30c4",
+"repository": {
+"full_name": "azerothl/akasha-os",
+"id": 1331331344,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/preservation/web-archiving/SKILL.md",
+"sha": "c593005b3a8364b3bca3c5a1105302970df33818",
+"repository": {
+"full_name": "ur-grue/autopunk-media-skills",
+"id": 1183197530,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/exp-discuss/SKILL.md",
+"sha": "cbd3b58b69ff05a2876adc3be6765ecd00594aea",
+"repository": {
+"full_name": "brilliantrough/agent-skills",
+"id": 1353400804,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "a6acffe5013d46ed606894239e72a2aef4d21bc4",
+"repository": {
+"full_name": "yologdev/yoyo-gasp",
+"id": 1287625181,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "a255d96f1345003e9cc1ca5c26f905f92fac56a1",
+"repository": {
+"full_name": "MarvelCollin/agent-skills",
+"id": 1296170514,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "42b37a8e0b2685bedb58047ba947675d13c753f4",
+"repository": {
+"full_name": "exm7777/co-founder",
+"id": 1298098575,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/grounded-citations/SKILL.md",
+"sha": "462ca263f49f94e6ad10accd0d5547a9930cc19e",
+"repository": {
+"full_name": "sepiol026-wq/Kestrel",
+"id": 1467701228,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "7826e2f387ed5d4f59ef6ea1187a2422c1dde10e",
+"repository": {
+"full_name": "Richy-was-here/gg-godot",
+"id": 1436104028,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/temporal-population/SKILL.md",
+"sha": "7f82035996110fc6e5c4211eb27f9697a2e295f3",
+"repository": {
+"full_name": "MarceloClaro/OpenCode_Ecosystem",
+"id": 1241037350,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/research-case-law-search/SKILL.md",
+"sha": "2dc2eb417d517ec5d2ef024ed77a9166bda91b95",
+"repository": {
+"full_name": "sboghossian/mini-claude-for-legal",
+"id": 1238562950,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "0870b80cb6ca082fd869bc6818e549017634d69b",
+"repository": {
+"full_name": "thoreinstein/obsidian-rag",
+"id": 1176085353,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/llms-text-exports/SKILL.md",
+"sha": "9e227ee1641517e5adc3ed6bd6c4bada52891758",
+"repository": {
+"full_name": "edtechdev/aied",
+"id": 1315476009,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/summarizer/SKILL.md",
+"sha": "bd41b7a81805ee6d97de840375e53114bea472c6",
+"repository": {
+"full_name": "xcrrr/claude-skills",
+"id": 1185601054,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/concept-testing/SKILL.md",
+"sha": "551c020bfb7baffcf3632e1da8cb933f14202116",
+"repository": {
+"full_name": "itsual/agent-skills-collection",
+"id": 1305807903,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/research-tax-treatment-lookup/SKILL.md",
+"sha": "1c08c1c9ea6eed2b845acf350432f103842219a3",
+"repository": {
+"full_name": "sboghossian/mini-claude-for-legal",
+"id": 1238562950,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/blog-reader/SKILL.md",
+"sha": "4316343de1185055319379a77116d911369ff94d",
+"repository": {
+"full_name": "dongzhuoyao/tao-research-skills",
+"id": 1163286146,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "c2958d9a769101e9f968a78fc6bb4eea0f8a9b1e",
+"repository": {
+"full_name": "shrivatsas/dev-setup",
+"id": 312959028,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/literature-review/SKILL.md",
+"sha": "1eea718d03a3d0affe31b4b1a8fc7456d43dbbd3",
+"repository": {
+"full_name": "itsual/agent-skills-collection",
+"id": 1305807903,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "4946168b66a11587f7af53d39cd3a6ba7905db2a",
+"repository": {
+"full_name": "drsamonline/skills",
+"id": 1429299337,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "8afa632bb3855fa758829a09316b65ba4a2ac4c1",
+"repository": {
+"full_name": "imgabrieldev/hexagram",
+"id": 1348536950,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/research-jurisdiction-comparison/SKILL.md",
+"sha": "a7b265cde7900cdb2d87ffb2ecc5e1324612037c",
+"repository": {
+"full_name": "sboghossian/mini-claude-for-legal",
+"id": 1238562950,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/corpus-text-sweep-safety/SKILL.md",
+"sha": "87e05f8305320e7b856118e2eca9835289061258",
+"repository": {
+"full_name": "edtechdev/aied",
+"id": 1315476009,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/gate-exemption-semantics/SKILL.md",
+"sha": "951a1807a5c8e0700ed0b5b6fdafd576f4d8dd5a",
+"repository": {
+"full_name": "edtechdev/aied",
+"id": 1315476009,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/verify-report-citations/SKILL.md",
+"sha": "65a056f380d1f52ded56de58ad9d4f198a47388c",
+"repository": {
+"full_name": "iging/sauron",
+"id": 1379762702,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/pdf-source-identification/SKILL.md",
+"sha": "0525e95ddf5f41bf214f32b4b0685a121bbd10ba",
+"repository": {
+"full_name": "edtechdev/aied",
+"id": 1315476009,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/research-regulator-guidance-lookup/SKILL.md",
+"sha": "66cc6d0e75b76f218d2b8b0f8e7a24e188f5dcaa",
+"repository": {
+"full_name": "sboghossian/mini-claude-for-legal",
+"id": 1238562950,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/research-paper-writing/SKILL.md",
+"sha": "a6f3438251210cf7f838eea5447e23292be88bc5",
+"repository": {
+"full_name": "ouwei2013/teames",
+"id": 1241252955,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/scholarly-discovery-recall/SKILL.md",
+"sha": "11f7edeb48e232816e55b0bd3d3ee4cb2028b174",
+"repository": {
+"full_name": "edtechdev/aied",
+"id": 1315476009,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "7d3a7111076250a501db57fa23694ecea0cb8324",
+"repository": {
+"full_name": "mxrsv/agents-skills",
+"id": 1290148408,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/arxiv/SKILL.md",
+"sha": "0b7ecee6e06b9307c47dabfb4b67f981e16b02c6",
+"repository": {
+"full_name": "johsua092-ui/synapse-ai-agent",
+"id": 1345273292,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/peer-review/SKILL.md",
+"sha": "6cb4f8cfcc5577b3b1fd3a138e63d1c8dde75cd0",
+"repository": {
+"full_name": "userInner/SKILLS",
+"id": 1304718994,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/results-report/SKILL.md",
+"sha": "6af2dad4e9d3c0a45255a39f95052e1e87c93061",
+"repository": {
+"full_name": "Tx1207/hello-scholar-old",
+"id": 1209502885,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "36cb7e2431549625b63972b2521d87907fbe001a",
+"repository": {
+"full_name": "jahonn/ProAgent-OS",
+"id": 1436678477,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "d375ed36e6f7b5339a232667b807535c799ad4db",
+"repository": {
+"full_name": "R4yHarris/github-agent-roster",
+"id": 1393906600,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "d7ee6c45b320b89c78483b6faf2dae87315e6052",
+"repository": {
+"full_name": "FantasticDevHQ/pi-fleet",
+"id": 1295218449,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "5b4f2fe4df1784b59d4d64d301dfcf54a4a1093b",
+"repository": {
+"full_name": "tyroneross/research-plugin",
+"id": 1213986098,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "8e31d9c7884d3bd21353b482690e5861491b64b7",
+"repository": {
+"full_name": "markosAMO/Alfred",
+"id": 1368048116,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "cd9ec61ce2d2c5a8b2ae81603662c5ddfe13b004",
+"repository": {
+"full_name": "nrempel/claude-research",
+"id": 1134025974,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "36e7cbd956e27650458bac1cf96c816cf423c115",
+"repository": {
+"full_name": "Fldicoahkiin/awase",
+"id": 1473865874,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "13bada6503f34632899b2d3641503e670b149521",
+"repository": {
+"full_name": "kashman001/ai-workspace-template",
+"id": 1279330783,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "b8f2d9e6f8cb4ddb54e4a478a6044999d57a3ee3",
+"repository": {
+"full_name": "GdMacmillan/sia-web-agent",
+"id": 1243082427,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "65f5edd3ca08eb7a131f70d394b9ea215c68647a",
+"repository": {
+"full_name": "mbourmaud/sillage-workflow",
+"id": 1334146560,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "9c629cb12d646df9d1f3f565cccc12290ea1db8b",
+"repository": {
+"full_name": "manastalukdar/ai-devstudio",
+"id": 1142191783,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "f4c55c916ed1ae8c0e8255ddac87525b827d53a5",
+"repository": {
+"full_name": "abhinavborah/borah-skills",
+"id": 1431456922,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "9a165e1f218ad65cfa6ec66c57b3d910f564fa55",
+"repository": {
+"full_name": "logan-hunt/forge",
+"id": 1457286709,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "56d4766e92be9c952692570834648750bda7a9b7",
+"repository": {
+"full_name": "danstrem2/clawdbot-skill-master-pack",
+"id": 1146716403,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "e9a22ffc2ac1fac9a7c37051414d6d4e86680f1a",
+"repository": {
+"full_name": "dweng0/jive-heating",
+"id": 1428912899,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "SKILLS/RESEARCH/001-academic-paper/SKILL.md",
+"sha": "521eedf2a4e688916416f0bac27a22486a481daf",
+"repository": {
+"full_name": "bouclem/skills",
+"id": 1246007794,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/github-skill-research/SKILL.md",
+"sha": "39cb16bd0410ff58fd95b2139fe7e523d1950b79",
+"repository": {
+"full_name": "ntaffzii/Skill-Agents",
+"id": 1264051135,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/academic-paper-reviewer/SKILL.md",
+"sha": "9336524c441b724453a93c99333cee075e4ba372",
+"repository": {
+"full_name": "GPTtang/skill-atlas",
+"id": 1181707412,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/arxiv/SKILL.md",
+"sha": "0d48045878a66cf59b427289aed060c6322b6b55",
+"repository": {
+"full_name": "pmb2/hermes-starter",
+"id": 1331244501,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/arxiv/SKILL.md",
+"sha": "1d5e62d9d8464a78e45d3ca5c342d3000521bc65",
+"repository": {
+"full_name": "loteiron/ZeusAgent",
+"id": 1363354171,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/arxiv/SKILL.md",
+"sha": "6c23df555eac13f110a92fc69ec34ab759a67629",
+"repository": {
+"full_name": "aayushsoam/clawbo-agent",
+"id": 1228278210,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/arxiv/SKILL.md",
+"sha": "84eb5f442c861f9cc4a990069496c4b516adff39",
+"repository": {
+"full_name": "daryllvelonio2-bit/shiina-cli",
+"id": 1394840946,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/arxiv/SKILL.md",
+"sha": "291e8b4637d679557a70897d32ff7761dec37976",
+"repository": {
+"full_name": "anyforge/apex-agent",
+"id": 1363446483,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/scout/SKILL.md",
+"sha": "b39ad91dcfde6840d554a440a59ab9f89355418d",
+"repository": {
+"full_name": "apattichis/agentic-research-toolkit",
+"id": 1445963923,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/to-spec/SKILL.md",
+"sha": "3f52599ae2a4347aee5a07432c2707518e691a7f",
+"repository": {
+"full_name": "kartikkamboj380-star/Agent-skills-5100-skills-",
+"id": 1474369806,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/grounded-citations/SKILL.md",
+"sha": "33de98a35e230e54aed7ea643715371a9946eb60",
+"repository": {
+"full_name": "johsua092-ui/synapse-ai-agent",
+"id": 1345273292,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/llm-wiki/SKILL.md",
+"sha": "6f91df2a10bfa6e347d48e8afe195e60604ee9c8",
+"repository": {
+"full_name": "sligo-droid/hermes-agent",
+"id": 1240000115,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/llm-wiki/SKILL.md",
+"sha": "3a37f9595a388c6c22d33707e7902f64b0663c35",
+"repository": {
+"full_name": "Yangel-hide/video-production-planner-agent",
+"id": 1228079484,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/llm-wiki/SKILL.md",
+"sha": "b182608995f3c252d99be3c580e7bcfa13a65c9e",
+"repository": {
+"full_name": "HappynessI/Hermes_Project",
+"id": 1382759459,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/llm-wiki/SKILL.md",
+"sha": "201027b4a442b4a73d97a2c83d3147eab538ca61",
+"repository": {
+"full_name": "Vibarche/indagis-agent",
+"id": 1324714935,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/llm-wiki/SKILL.md",
+"sha": "afe8ed2fb242912f68697ff9a4f0e1888930f21e",
+"repository": {
+"full_name": "AdityaKumar41/arcen-agent",
+"id": 1260656129,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/torchdrug/SKILL.md",
+"sha": "46a50e09ea4a835ac8d3c32aea6faf24bcbc08cd",
+"repository": {
+"full_name": "kartikkamboj380-star/Agent-skills-5100-skills-",
+"id": 1474369806,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "22a375771583cb99d0fb9095f3e5445870289ef1",
+"repository": {
+"full_name": "Jedward23/claude-research-skill",
+"id": 1200190126,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "ff52d3a46c78bf9f7cd20f2baff063dde5d1f9de",
+"repository": {
+"full_name": "q-sakib/SHARK_AI_MNG_localscope_setup",
+"id": 1353628576,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "9129b7aab75c320d8df3b01a82c4761e9a1b1d79",
+"repository": {
+"full_name": "toiladoong/super-agents",
+"id": 1464926380,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "26180354716892c370a8ffcaee3f4b6d7fe9c294",
+"repository": {
+"full_name": "yama-sitter/claude-config",
+"id": 1151279627,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "ad97055fcac5be142481e5d00118f182d63b5873",
+"repository": {
+"full_name": "AdrichDev/nexus",
+"id": 1316652908,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "0b85fcad9cbba4c40742c1b8719207b816c33753",
+"repository": {
+"full_name": "jawhnycooke/mission-control",
+"id": 1250591817,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "fc98773a84c279e2c85c77e6a0521a212258df10",
+"repository": {
+"full_name": "hiondal/market-research",
+"id": 1154520260,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "8afb04facf1641dc6cc6fbc842c0cef868d3027b",
+"repository": {
+"full_name": "Mbaka11/Cowgorithm",
+"id": 1189683780,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "d79bbaedcbc4da2dedce0b7a0d19c0fe1f6804a7",
+"repository": {
+"full_name": "rookx88/worldcup",
+"id": 1180830515,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "d02c7f34019f40cc8e0f4f867d9fb486fc94ecdf",
+"repository": {
+"full_name": "felixboehm/research-aggregation",
+"id": 1188069560,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "e676486bfd297cb00ed3cc90a52cef05a414a4b9",
+"repository": {
+"full_name": "ahpa5246-lgtm/iraqi-writer",
+"id": 1410628546,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "5ca482d59e3479353ff18e801479c92c0ae16353",
+"repository": {
+"full_name": "kalambet/skills",
+"id": 1479400688,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "514f841cd3e9e396384598497f3343a560a63504",
+"repository": {
+"full_name": "phoxiao/kivi-claude-skills",
+"id": 1193491616,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "02e21a64b9d676912faa321ea67964c30edd8257",
+"repository": {
+"full_name": "mulosbron/writing-skills",
+"id": 1458847303,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "b899a52f33ada581460441d553cdd0d35c7c7197",
+"repository": {
+"full_name": "unlovedproductions/unlovedproductions-operations-system",
+"id": 1271142470,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "7263a8c0c4bfb0a5e0abc44edda9577d9227809d",
+"repository": {
+"full_name": "Bhomesh/agent-harness",
+"id": 1411713927,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/polymarket/SKILL.md",
+"sha": "29de3c7d6669a4a00a5d9d9cc7b0e7893a3ee116",
+"repository": {
+"full_name": "AdityaKumar41/arcen-agent",
+"id": 1260656129,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/polymarket/SKILL.md",
+"sha": "9adfcd2ad4ce575fe1539679a68616ce10108ef8",
+"repository": {
+"full_name": "linfordWu/owls",
+"id": 1220835922,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/blogwatcher/SKILL.md",
+"sha": "b93a7bee2b9814000cb158243f9d34df1ecacbbb",
+"repository": {
+"full_name": "AdityaKumar41/arcen-agent",
+"id": 1260656129,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/research-deep/SKILL.md",
+"sha": "18753551f989d230acc24add5a47f1adeef90299",
+"repository": {
+"full_name": "rafeeqinea/claude-academic-toolkit",
+"id": 1176371683,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "56d4766e92be9c952692570834648750bda7a9b7",
+"repository": {
+"full_name": "abk234/searxng-skill",
+"id": 1142870674,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/research/SKILL.md",
+"sha": "56d4766e92be9c952692570834648750bda7a9b7",
+"repository": {
+"full_name": "TheSethRose/clawdbot-backup",
+"id": 1141799107,
+"fork": false
+}
+}
+]
+}
+},
+{
+"source": "design-q8-empty",
+"q": "filename:SKILL.md path:zzqqxxnotreal123",
+"page": 1,
+"status": 200,
+"headers": {
+"X-Ratelimit-Limit": "10",
+"X-Ratelimit-Remaining": "9",
+"X-Ratelimit-Reset": "1796829135",
+"X-Ratelimit-Resource": "code_search",
+"X-Ratelimit-Used": "1"
+},
+"body": {
+"total_count": 0,
+"incomplete_results": false,
+"items": []
+}
+},
+{
+"source": "design-q9-multi-slug",
+"q": "filename:SKILL.md path:skills/git-commit",
+"page": 1,
+"status": 200,
+"headers": {
+"X-Ratelimit-Limit": "10",
+"X-Ratelimit-Remaining": "9",
+"X-Ratelimit-Reset": "1796829350",
+"X-Ratelimit-Resource": "code_search",
+"X-Ratelimit-Used": "1"
+},
+"body": {
+"total_count": 293,
+"incomplete_results": false,
+"items": [
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "5949ea533720e01292e4775d0e6b5f4a1604a860",
+"repository": {
+"full_name": "spinabot/brigade",
+"id": 1274498048,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "5bc0c487b128e2b75cbaa8f331a5bc1d7e583e1c",
+"repository": {
+"full_name": "decebals/claude-code-java",
+"id": 1145838604,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "a6be222b4f8a4d9b77e10f88f483eb88a6de86d7",
+"repository": {
+"full_name": "redai-studio/Relax",
+"id": 1209020591,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "41f97402da8f302458f0b7aea5b3fd29889aaa9c",
+"repository": {
+"full_name": "adongwanai/learn-workbuddy",
+"id": 1293344456,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "4101242d85a85db3d7e5a8b7f3882964c7141d3b",
+"repository": {
+"full_name": "lightspeedwp/.github",
+"id": 243170989,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "12b17eeca45b7cec302887fc9b6cffd46f039914",
+"repository": {
+"full_name": "Dimon94/skills",
+"id": 1058736996,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "6e76c0efabbca8453c2cf0496fc9c59d2e07d3b3",
+"repository": {
+"full_name": "duoglas/simple-harness-kit",
+"id": 1198006126,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "f2f66a126d121ae5d79e29abfecf1d25eaabbd3f",
+"repository": {
+"full_name": "tsaol/awesome-claude",
+"id": 717689109,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "9104f758acca5b6037a3ebb2fc107d826c8959e0",
+"repository": {
+"full_name": "marcusrbrown/systematic",
+"id": 1141005952,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "478a55c65608ddef2f6f4fbdb0965a67fbbc294b",
+"repository": {
+"full_name": "johnqtcg/awesome-skills",
+"id": 1180485483,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "5b8ba22a877762e8b69d366d15c4a30cc4632961",
+"repository": {
+"full_name": "jaskirat1616/grok-skills",
+"id": 1351066417,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "353a3e93c60cbaacedbee977ec7e87737c83a737",
+"repository": {
+"full_name": "PL-Coding-GmbH/Skills",
+"id": 1278927448,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "10ba84ed33ce29f87aa989c669b567546ff8757b",
+"repository": {
+"full_name": "CamiloAndresGTRUniandes/lucy-ai",
+"id": 1223418686,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "f45159ab0dda78319a97d4c284f2fc8283504641",
+"repository": {
+"full_name": "tomzx/agents",
+"id": 1025949000,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "3b9dac3e914408dd1225859b9d9a00d51eac0325",
+"repository": {
+"full_name": "DauQuangThanh/hanoi-rainbow",
+"id": 1107516872,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "aa2af75fefd061c7fcc9f2b4fbb6fe3a07a3347d",
+"repository": {
+"full_name": "richardcb/oh-my-gemini",
+"id": 1143205611,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "6cf3c586f0748f186dcea6e2882a8405161cf566",
+"repository": {
+"full_name": "MorningStar0709/trae-agent-enhancements",
+"id": 1223569332,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "e2971b6abd6a990c900f40c20fad7f7e5eae501e",
+"repository": {
+"full_name": "nibzard/looper",
+"id": 1137276091,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "ae4c4290f83f77166adce101579fc662cee72823",
+"repository": {
+"full_name": "LeanerCloud/dotclaude",
+"id": 1212717547,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "5d8d2bff5f53f8e64e8d2941f29f11cbbb4ee691",
+"repository": {
+"full_name": "antoniocascais/claude-code-toolkit",
+"id": 1067967493,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "d44eaa442940e891f4e776a9cacaec335b346f25",
+"repository": {
+"full_name": "goncalossilva/tau",
+"id": 1224673448,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "f48443a7c9c211861f540ecb72fdb5e4929c1fec",
+"repository": {
+"full_name": "Fan-s-Collective/git-commit-skills",
+"id": 1227317243,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "8d9828cff55654dfd0461cac18d367783f374b1a",
+"repository": {
+"full_name": "hzy970907/fish-claude-code",
+"id": 1164020710,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "07f7fa0c4cad6fe38ffe858da672c5be8fceb1ca",
+"repository": {
+"full_name": "pumu21600-boop/Pawch-Agent",
+"id": 1445691291,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "eaddc6e886ccb5f58e6e53f6cff7c7c853ebc0e7",
+"repository": {
+"full_name": "eight-atulya/atulya",
+"id": 937089363,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "3d1864eeb141052071766240c063cdb165323fe8",
+"repository": {
+"full_name": "nledford/engineering-review-board",
+"id": 1276032812,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "557e357c6d55c3222597ee099ded665951fc506d",
+"repository": {
+"full_name": "iAmMccc/ai-essentials",
+"id": 1205502950,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "55ca646032c444464c764d6986405897edc89753",
+"repository": {
+"full_name": "PanPanFR/oh-my-openkilo",
+"id": 1349367245,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "c6ea27c05e64d153208908e02d00738b7071878e",
+"repository": {
+"full_name": "evolplus/talos",
+"id": 1271837028,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "4b5b22ed4584299b19e32ff145cd7291338fd4b5",
+"repository": {
+"full_name": "mgiovani/ai-arsenal",
+"id": 1048586881,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "67a2263b2c9d789ab9af67f61736e5dcf17c9892",
+"repository": {
+"full_name": "mykaarma/kaarma-skills",
+"id": 1223385688,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "1027ccb66b86783987e5e4d9a737b93f77e143c3",
+"repository": {
+"full_name": "pivoshenko/pivoshenko.ai",
+"id": 1170126720,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "5ada2d21dedd912b8bf1c8c17742f5cb03b52b74",
+"repository": {
+"full_name": "Jonathan0823/opencode-config",
+"id": 1150235094,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "1617700465d300faa3a774815e8d3cee3ce1ae2d",
+"repository": {
+"full_name": "opencloudtool/opencloudtool",
+"id": 877716744,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "d1a58308ccdd5317d901273e3293479ba8736515",
+"repository": {
+"full_name": "JUNERDD/skills",
+"id": 1177074478,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "b3d1f023a52042fa8ccd465bd2102387c84c6c43",
+"repository": {
+"full_name": "vekzz-dev/opencode-skills",
+"id": 1194827233,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "cf95cee8bbceada09505e34de9daffc5573e0de1",
+"repository": {
+"full_name": "FuDesign2008/open-skills",
+"id": 1168333314,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "3c650df60a55ab3116cddb0c119e49231b05e24b",
+"repository": {
+"full_name": "apgamerinfo/boyser-ai",
+"id": 1260442792,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "535e922d3eca90eb2f74ae133baec7d40eca4e35",
+"repository": {
+"full_name": "dmythro/agent-skills",
+"id": 1164858198,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "435cf7167fde1976816537e746f4ae45d9f09dfc",
+"repository": {
+"full_name": "AruNi-01/atmos",
+"id": 1134964519,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "4378232280f2e64e015ef76eaee348c89d5d42db",
+"repository": {
+"full_name": "prog-time/claude-config-main",
+"id": 1212789542,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "3cf0dfdc89329ef1854e3aafa20ccf24130effa6",
+"repository": {
+"full_name": "OiAnthony/.agents",
+"id": 1137489611,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "b47b8e9343e62a356816955f78444847e7551230",
+"repository": {
+"full_name": "ROCm/rocprofiler-systems-skills",
+"id": 1149860168,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "fc79aa486a3b483105b86ff77cb2d8f909d52913",
+"repository": {
+"full_name": "LEUNGUU/pi-agent-config",
+"id": 1136185612,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "0525315da51594b3380128e675610307a33f4d62",
+"repository": {
+"full_name": "KunjShah95/neuron-os",
+"id": 1254767167,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "dcadc4fad53fc8e9fb281865d10ee33ee5f2f5bf",
+"repository": {
+"full_name": "gabrieldabbah/genesis",
+"id": 1288556845,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "cb31d5a1ba7f8c3d6f67a591674ba4fa970cd852",
+"repository": {
+"full_name": "tassosgomes/my-skills",
+"id": 1213736764,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "70f86e9d4102f9a231cdb07f0f181085c6dfe4f4",
+"repository": {
+"full_name": "Hacky-DH/learn",
+"id": 3591140,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "8557abea68cad0eac0ee56abdc81f42977345294",
+"repository": {
+"full_name": "igorkulman/pi-skills",
+"id": 1344848421,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "241cc1b585532b31831b2828fdbe9380c05ed187",
+"repository": {
+"full_name": "offmiijin/pi-config",
+"id": 1269775431,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "9c32bd3994f20bb2099ba73fbc93edf44784cfcc",
+"repository": {
+"full_name": "vertexcover-io/harness-engineering",
+"id": 1182923589,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "53d4c9f7056670cbfb14de2295f80edab98cbed5",
+"repository": {
+"full_name": "Shavakan/claude-marketplace",
+"id": 1089457401,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "3042aefc17360a4b91bbe8292c657edcef381491",
+"repository": {
+"full_name": "OpalBolt/Personal-AI-Marketplace",
+"id": 1214609531,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "072a6e53cf5e276e73fb8af76bafffc0d69ca24b",
+"repository": {
+"full_name": "hobbestherat/gogent",
+"id": 1272623705,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "8011efd637bc55b09925ae1841482655a3b57aad",
+"repository": {
+"full_name": "791994545/Deepseek-Reasonix-Autopilot",
+"id": 1247804659,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "8be422f7f6cbf9ce4174152aa1858a87312b200e",
+"repository": {
+"full_name": "jabworks/agentic-toolkit",
+"id": 1252553297,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "e7b19af4bbf7a9632056b8551d89670bada3b0e4",
+"repository": {
+"full_name": "pedromsmoreira/ai-configs",
+"id": 1141312958,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "228a1ca7d2e414bcb7295be44f3631565a1256a9",
+"repository": {
+"full_name": "kurokeita/ai-agent",
+"id": 1136129328,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "0f4d6e4c438aeb29c788881d3e5776e4f19d4e5a",
+"repository": {
+"full_name": "LongJohnSilver1504/claude-skills",
+"id": 1196368848,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "95f1252b28c75c713c747266fb6fa735152ed9f3",
+"repository": {
+"full_name": "yyykf/spellbook-skills",
+"id": 1149827769,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "a81a2026eaf0961f2e6d5d5de1e500324cf4725e",
+"repository": {
+"full_name": "anthuanvasquez/agents-skills",
+"id": 1147355235,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "95d2f9b44b56993fa5742e4640efdef6189454b8",
+"repository": {
+"full_name": "jiangxin/spex",
+"id": 1335514489,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "c1b6de0b0d03dbb10b48ba992ecd8c45f31687db",
+"repository": {
+"full_name": "mir-am/skills-agents-ai-coding",
+"id": 1158066826,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "21c224bcb31e29ec83038e4fd4271204305b5fab",
+"repository": {
+"full_name": "mystilleef/llm-agent-skills",
+"id": 1137184357,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "27fd55e7cfc080e330197509b9392ab6eef333fc",
+"repository": {
+"full_name": "baklib-tools/skills",
+"id": 1196708927,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "c35f13b8760c18e5c087e08a762279c5ceab1fb6",
+"repository": {
+"full_name": "asleekgeek/claude-multiagent-catalogue",
+"id": 1243582663,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "8fe487db786fc43e7b17e4a0023028225b76f0de",
+"repository": {
+"full_name": "itsmechlark/laptop",
+"id": 294020412,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "3c77b804bac28e972d5c33100ab5df3de3bdeba1",
+"repository": {
+"full_name": "arapower/dotfiles",
+"id": 345248995,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "41abb294d181fa6b9c0b23ae23ad478ec7c03a3d",
+"repository": {
+"full_name": "akpandeya/config",
+"id": 533035277,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "a589855aec7ee12c66d151ffdefac44ea4226650",
+"repository": {
+"full_name": "Groveer/nvvim",
+"id": 853251353,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "56ee3bf87ac38bc436e3692852b1eb1a1b695ead",
+"repository": {
+"full_name": "jcasnellie69/homelab-config",
+"id": 1015142704,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "d8daeaa29f8b79470f6d893a858a51079c90c9da",
+"repository": {
+"full_name": "NavarrePratt/claude-settings",
+"id": 1125532801,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "628092a501e49de9cbfcfa933042f2e4d7c74719",
+"repository": {
+"full_name": "jmfontaine/agent-skills",
+"id": 1081507516,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "2c432a61120919b1991a59f4d3aabc6264cc7850",
+"repository": {
+"full_name": "s1n7ax/claude",
+"id": 1255199411,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "0433c7da7cc784677f01f4875d4a7499a3f6c61d",
+"repository": {
+"full_name": "cormacc/dotagents",
+"id": 1232362461,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "9e462e47cc22fce765427585bd32a86f20ec5bb2",
+"repository": {
+"full_name": "lneninger/claude-agentic-auto-improve",
+"id": 1367650418,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "6eccdc01b4bf58c9b5bb9b769319862398af59a9",
+"repository": {
+"full_name": "mgerdov-igt/ai-cookbook",
+"id": 1296582699,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "1f170e1b021a7f8a84e61b6fd8f149bac7ad6b43",
+"repository": {
+"full_name": "craft-agent/git-tools",
+"id": 1444219463,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "4e7bebf388e2ad468bd136396e72eafcb68d80d9",
+"repository": {
+"full_name": "0pen-Sourcer/awesome-hearth-skills",
+"id": 1302855043,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "c940282f9e946080d53b48f8e9738f8e90e0330b",
+"repository": {
+"full_name": "EnkeZ/tgsopd",
+"id": 1257832990,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "e81d3d782776b45529a1813692f97a7bb92b0f2c",
+"repository": {
+"full_name": "AlpineVibrations/clt-rs",
+"id": 1207429394,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "88e1702767ebfb0858938a897217abb6577d5370",
+"repository": {
+"full_name": "juanca202/sdd-devkit",
+"id": 1233366005,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "4911c2dc51e56b58cbc9a5205536af2c9ceff63e",
+"repository": {
+"full_name": "qinscode/qstack",
+"id": 1464069514,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "355a0f9bc4e6703079c27449892523db5e3b1c89",
+"repository": {
+"full_name": "ColRuDev/job-candidate-matcher",
+"id": 1189900281,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "957019c935bd3110d779995cc070ae72501bb02e",
+"repository": {
+"full_name": "tcfialho/Herald.Ai.Skills",
+"id": 1178033543,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "5538746816e270d7f3f74a48c621c578968f681c",
+"repository": {
+"full_name": "07XYGIN/skills-List",
+"id": 1348037931,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "90518d67409c98260feeb435e122fb39549fb1ff",
+"repository": {
+"full_name": "r2r0garza/north-star-ts",
+"id": 1341309104,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "6a86d2e3c3c9f67dd3d84e4e7583415b7a7b61f6",
+"repository": {
+"full_name": "using-system/ai-dev-extensions",
+"id": 1209757615,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "3d76d1c1bbac55f1b7ae441b1012dbb85df67968",
+"repository": {
+"full_name": "chaerrypick01/copilot-team-kit",
+"id": 1274633375,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "68b2fd10fec5356b4a8aaa5b30424fb128c946cd",
+"repository": {
+"full_name": "JPratama7/skills",
+"id": 1326270195,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "30d6dc4e03c392374226f49d30d96af430230dc3",
+"repository": {
+"full_name": "Alice52/.agents",
+"id": 1357823074,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "a4d7b5a37f0c8aa553f4551ab99eaf48d58d01bc",
+"repository": {
+"full_name": "tax-mux/ticket-driven",
+"id": 1371797359,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "18dc4d0a3a736f24a3c5d015ccef6bc7ff09be2a",
+"repository": {
+"full_name": "iromu/awesome-qwen",
+"id": 1204313989,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "b7c17770d48c78a03975d5f95ae7129636f4b9f9",
+"repository": {
+"full_name": "audok/git-commit",
+"id": 1335576675,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "b7f38205c07e071c699c67ef23766420cd47590f",
+"repository": {
+"full_name": "Naz-Ovh/skills",
+"id": 1479096891,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "52f5389da239f7bb2dddf0dde0647c77e371fb64",
+"repository": {
+"full_name": "sand4rbh/kimono",
+"id": 1213117208,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "0d2335070bece427fbe2a3802dee72d78818dd9d",
+"repository": {
+"full_name": "davidarce/devrune-starter-catalog",
+"id": 1191997033,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "80e90eca46469ff2ae7aedad2f5042b09b7132bb",
+"repository": {
+"full_name": "minjun1177/aetheris",
+"id": 1341882346,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "be890072e9ec1599c0ec451894cf482faba84cc5",
+"repository": {
+"full_name": "rjstone/github-ninja-plugin",
+"id": 1474221091,
+"fork": false
+}
+},
+{
+"name": "SKILL.md",
+"path": "skills/git-commit/SKILL.md",
+"sha": "274c596fb5f86891845e83384803dba6383c25ab",
+"repository": {
+"full_name": "srdjan/structured-git-commits",
+"id": 1152851267,
+"fork": false
+}
+}
+]
+}
+}
+]

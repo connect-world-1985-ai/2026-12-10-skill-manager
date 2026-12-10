@@ -1,0 +1,181 @@
+[
+ {
+  "url": "https://github.com/anthropics/skills",
+  "repo": "anthropics/skills",
+  "ref_form": "default branch main",
+  "pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "path": "(root)",
+  "skills_found": 20,
+  "chosen": [
+   "skills/academy-guide",
+   "skills/algorithmic-art",
+   "skills/brand-guidelines"
+  ],
+  "ask_user": true,
+  "notes": [],
+  "tree_truncated": false,
+  "calls": 3
+ },
+ {
+  "url": "https://github.com/anthropics/skills.git",
+  "repo": "anthropics/skills",
+  "ref_form": "default branch main",
+  "pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "path": "(root)",
+  "skills_found": 20,
+  "chosen": [
+   "skills/academy-guide",
+   "skills/algorithmic-art",
+   "skills/brand-guidelines"
+  ],
+  "ask_user": true,
+  "notes": [],
+  "tree_truncated": false,
+  "calls": 3
+ },
+ {
+  "url": "https://github.com/anthropics/skills/",
+  "repo": "anthropics/skills",
+  "ref_form": "default branch main",
+  "pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "path": "(root)",
+  "skills_found": 20,
+  "chosen": [
+   "skills/academy-guide",
+   "skills/algorithmic-art",
+   "skills/brand-guidelines"
+  ],
+  "ask_user": true,
+  "notes": [],
+  "tree_truncated": false,
+  "calls": 3
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+  "repo": "anthropics/skills",
+  "ref_form": "branch/tag",
+  "pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "path": "skills/pdf",
+  "skills_found": 1,
+  "chosen": [
+   "skills/pdf"
+  ],
+  "ask_user": false,
+  "notes": [],
+  "tree_truncated": false,
+  "calls": 5
+ },
+ {
+  "url": "https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md",
+  "repo": "anthropics/skills",
+  "ref_form": "branch/tag",
+  "pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "path": "skills/pdf",
+  "skills_found": 1,
+  "chosen": [
+   "skills/pdf"
+  ],
+  "ask_user": false,
+  "notes": [],
+  "tree_truncated": false,
+  "calls": 6
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064/skills/pdf",
+  "repo": "anthropics/skills",
+  "ref_form": "full SHA",
+  "pin": "1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064",
+  "path": "skills/pdf",
+  "skills_found": 1,
+  "chosen": [
+   "skills/pdf"
+  ],
+  "ask_user": false,
+  "notes": [],
+  "tree_truncated": false,
+  "calls": 5
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/1780c5e/skills/pdf",
+  "repo": "anthropics/skills",
+  "ref_form": "short SHA",
+  "pin": "1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064",
+  "path": "skills/pdf",
+  "skills_found": 1,
+  "chosen": [
+   "skills/pdf"
+  ],
+  "ask_user": false,
+  "notes": [],
+  "tree_truncated": false,
+  "calls": 5
+ },
+ {
+  "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/v2.72.0/scientific-skills",
+  "repo": "K-Dense-AI/scientific-agent-skills",
+  "ref_form": "branch/tag",
+  "pin": "526ebce143bc326f44471554e33d66a19c840360",
+  "path": "scientific-skills",
+  "skills_found": 0,
+  "chosen": [],
+  "ask_user": false,
+  "notes": [],
+  "tree_truncated": false,
+  "calls": 4
+ },
+ {
+  "url": "https://github.com/anthropics/skills/tree/cj/claude-api-resync/skills/claude-api",
+  "repo": "anthropics/skills",
+  "ref_form": "branch/tag",
+  "pin": "cdfc3fffc7b0b678b170b2c86d32cc03b5fef5ab",
+  "path": "skills/claude-api",
+  "skills_found": 1,
+  "chosen": [
+   "skills/claude-api"
+  ],
+  "ask_user": false,
+  "notes": [],
+  "tree_truncated": false,
+  "calls": 6
+ },
+ {
+  "url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/pdf/SKILL.md",
+  "repo": "anthropics/skills",
+  "ref_form": "branch/tag",
+  "pin": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "path": "skills/pdf",
+  "skills_found": 1,
+  "chosen": [
+   "skills/pdf"
+  ],
+  "ask_user": false,
+  "notes": [],
+  "tree_truncated": false,
+  "calls": 6
+ },
+ {
+  "url": "https://github.com/zstmfhy/zlibrary-to-notebooklm",
+  "repo": "zstmfhy/zlibrary-to-notebooklm",
+  "ref_form": "default branch main",
+  "pin": "4eb1f04a49e9bd2f846c26be4b025f8f9b9e7249",
+  "path": "(root)",
+  "skills_found": 1,
+  "chosen": [
+   ""
+  ],
+  "ask_user": false,
+  "notes": [],
+  "tree_truncated": false,
+  "calls": 3
+ },
+ {
+  "url": "https://github.com/OLDNAME-NOT-REAL/none",
+  "error": "repo lookup failed HTTP 404",
+  "calls": 1
+ },
+ {
+  "url": "https://github.com/anthropics/skills/pull/1",
+  "error": "unsupported github URL form: /pull/1",
+  "calls": 0
+ }
+]
