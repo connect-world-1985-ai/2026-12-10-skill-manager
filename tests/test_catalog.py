@@ -167,6 +167,132 @@ class UT08_CatalogRefresh(Sandbox):
         self.assertEqual(read_bytes(os.path.join(self.state_dir, "catalog.json")), before)
 
 
+    # ---- cut-short / unreadable tree bodies are a failed read of one repository, never an internal error
+    def _damage_trees(self, damage, bad_calls=None, only=None, first_n=None):
+        """Damage the body of 200 tree answers. `bad_calls`: damage only the first N calls per repo
+        (None = every call). `only`: lower-case repo names; `first_n`: only the first N distinct repos."""
+        orig = self.gh.request
+        seen, per_repo = [], {}
+
+        def req(method, path, params=None, headers=None, body=None):
+            if "/git/trees/" not in path:
+                return orig(method, path, params, headers, body)
+            repo = (path.split("/")[1] + "/" + path.split("/")[2]).lower()
+            if repo not in seen:
+                seen.append(repo)
+            hit = (only is None or repo in only) and (first_n is None or seen.index(repo) < first_n)
+            if hit:  # this repository "changed": no 304, a full 200 body comes back, and it gets damaged
+                headers = {k: v for k, v in (headers or {}).items() if k != "If-None-Match"}
+            resp = orig(method, path, params, headers, body)
+            per_repo[repo] = per_repo.get(repo, 0) + 1
+            if hit and resp.status == 200 and (bad_calls is None or per_repo[repo] <= bad_calls):
+                resp.body = damage(resp.body)
+            return resp
+        self.gh.request = req
+        self.tree_attempts = per_repo
+
+    @staticmethod
+    def _cut(body):
+        return body[:len(body) // 2]
+
+    def test_truncated_tree_keeps_previous_entry_and_continues(self):
+        before = self._old_catalog()
+        old = json.loads(before)
+        victim = old["seeds"][3]["full_name"]
+        self._damage_trees(self._cut, only={victim.lower()})
+        cat = C.refresh(self.client, self.state, self.clock())
+        self.assertEqual(cat["stats"]["errors"], 1)
+        self.assertEqual(len(cat["seeds"]), C.SEED_COUNT, "the failed seed keeps its previous entry")
+        kept = [s for s in cat["seeds"] if s["full_name"] == victim][0]
+        prev = [s for s in old["seeds"] if s["full_name"] == victim][0]
+        self.assertEqual(kept["folders"], prev["folders"])
+        self.assertEqual(kept["etag"], prev["etag"])
+        self.assertTrue(any(victim in n for n in cat["notes"]))
+        self.assertEqual(self.tree_attempts[victim.lower()], 3, "same attempt limit as network failures")
+        slept = self.client.limiter.slept
+        self.assertIn(2.0, slept, "same 2 s back-off as network failures")
+        self.assertIn(6.0, slept, "same 6 s back-off as network failures")
+
+    def test_truncated_tree_never_an_internal_error_from_the_command(self):
+        self._old_catalog()
+        self._damage_trees(self._cut, only={"anthropics/skills"})
+        code, out, err = self.run_cli("catalog", "refresh")
+        self.assertEqual(code, 0, err)
+        self.assertNotIn("Internal error", err)
+        self.assertNotIn("JSONDecodeError", err + out)
+
+    def test_bad_utf8_empty_and_non_object_body_count_as_failed_reads(self):
+        cases = {"bad-utf8": lambda b: b[:20] + b"\xff\xfe" + b[20:], "empty": lambda b: b"", "not-an-object": lambda b: b"[]"}
+        for name, damage in cases.items():
+            with self.subTest(case=name):
+                self.setUp()
+                try:
+                    self._old_catalog()
+                    self._damage_trees(damage, only={"anthropics/skills"})
+                    cat = C.refresh(self.client, self.state, self.clock())
+                    self.assertEqual(cat["stats"]["errors"], 1)
+                    self.assertEqual(len(cat["seeds"]), C.SEED_COUNT)
+                finally:
+                    self.tearDown()
+
+    def test_truncated_tree_retry_succeeds_on_later_attempt(self):
+        self._old_catalog()
+        self._damage_trees(self._cut, bad_calls=2, only={"anthropics/skills"})
+        cat = C.refresh(self.client, self.state, self.clock())
+        self.assertEqual(cat["stats"]["errors"], 0)
+        self.assertEqual(self.tree_attempts["anthropics/skills"], 3)
+        s = [x for x in cat["seeds"] if x["full_name"] == "anthropics/skills"][0]
+        self.assertTrue(s["folders"])
+        self.assertEqual(cat["notes"], [])
+
+    def test_truncated_tree_first_build_without_previous_entry_skips_seed(self):
+        self._damage_trees(self._cut, only={"anthropics/skills"})
+        cat = C.refresh(self.client, self.state, self.clock())
+        self.assertEqual(cat["stats"]["errors"], 1)
+        self.assertEqual(len(cat["seeds"]), C.SEED_COUNT - 1)
+        self.assertFalse(any(s["full_name"] == "anthropics/skills" for s in cat["seeds"]))
+
+    def test_truncated_tree_over_10_percent_keeps_old_catalog(self):
+        before = self._old_catalog()
+        n_fail = int(C.SEED_COUNT * 0.10) + 1
+        self._damage_trees(self._cut, first_n=n_fail)
+        with self.assertRaises(CatalogRefreshFailed) as cm:
+            C.refresh(self.client, self.state, self.clock())
+        self.assertIn("%d of %d" % (n_fail, C.SEED_COUNT), cm.exception.message)
+        self.assertEqual(read_bytes(os.path.join(self.state_dir, "catalog.json")), before)
+        code, out, err = self.run_cli("catalog", "refresh")
+        self.assertEqual(code, 4, err)
+        self.assertIn("kept the old catalog", err)
+
+    def test_truncated_tree_up_to_10_percent_still_saved(self):
+        self._old_catalog()
+        self._damage_trees(self._cut, first_n=int(C.SEED_COUNT * 0.10))
+        cat = C.refresh(self.client, self.state, self.clock())
+        self.assertEqual(cat["stats"]["errors"], 6)
+        self.assertEqual(len(cat["seeds"]), C.SEED_COUNT)
+
+    def test_valid_tree_and_304_unchanged_by_the_check(self):
+        cat = C.refresh(self.client, self.state, self.clock())
+        self.assertEqual(cat["stats"]["errors"], 0)
+        self.assertEqual(len([c for c in self.gh.calls if "/git/trees/" in c[2]]), C.SEED_COUNT, "one call per seed")
+        self.clock.advance(3600)
+        cat2 = C.refresh(self.client, self.state, self.clock())
+        self.assertEqual(cat2["stats"]["not_modified"], C.SEED_COUNT)
+        self.assertEqual(cat2["stats"]["errors"], 0)
+
+    def test_truncated_topic_search_is_a_clean_github_error(self):
+        orig = self.gh.request
+
+        def req(method, path, params=None, headers=None, body=None):
+            resp = orig(method, path, params, headers, body)
+            if path == "search/repositories" and resp.status == 200:
+                resp.body = resp.body[:len(resp.body) // 2]
+            return resp
+        self.gh.request = req
+        code, out, err = self.run_cli("catalog", "refresh")
+        self.assertEqual(code, 4, err)
+        self.assertNotIn("Internal error", err)
+
     def test_truncated_tree_marked(self):
         self.gh.catalog_trees["anthropics/skills"]["body"]["truncated"] = True
         cat = C.refresh(self.client, self.state, self.clock())

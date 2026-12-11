@@ -14,6 +14,9 @@ Retry (design 7.3): 403/429 with Retry-After -> wait that long; with
 Remaining 0 -> wait until Reset; otherwise (secondary limit) wait 62 s, then
 124 s. At most 3 attempts per request, one spoken-safe message per command.
 Network failures: up to 3 attempts with 2 s and 6 s back-off.
+An answer whose JSON body is cut short or otherwise unreadable (when the caller
+asks for `expect_json`) is retried on the same path, with the same attempt
+limit and back-off, and then fails as a NetworkError.
 """
 import base64
 import json
@@ -51,6 +54,17 @@ class Response:
         if not self.body.strip():
             return None
         return json.loads(self.body.decode("utf-8"))
+
+    def json_dict_ok(self):
+        """True when the body is complete, valid UTF-8 JSON holding an object.
+
+        A cut-short body (the connection dropped mid-answer) fails here, so the
+        caller can treat it like any other network failure instead of crashing.
+        """
+        try:
+            return isinstance(self.json(), dict)
+        except ValueError:  # JSONDecodeError and UnicodeDecodeError are both ValueErrors
+            return False
 
     def header_int(self, name):
         v = self.headers.get(name.lower())
@@ -273,7 +287,7 @@ class Client:
     def _count(self, bucket):
         self.counts[bucket] = self.counts.get(bucket, 0) + 1
 
-    def _call(self, bucket, fn):
+    def _call(self, bucket, fn, expect_json=False):
         attempt = 0
         secondary = SECONDARY_WAIT
         net_try = 0
@@ -308,6 +322,13 @@ class Client:
                 self.notify_once(SLOW_DOWN_MESSAGE)
                 self.limiter._wait(wait)
                 continue
+            if expect_json and resp.status == 200 and not resp.json_dict_ok():
+                # Cut-short or unreadable body: same retry path as a network failure.
+                net_try += 1
+                if net_try >= MAX_ATTEMPTS:
+                    raise NetworkError("GitHub sent an incomplete answer that could not be read.")
+                self.limiter._wait(NETWORK_BACKOFF[net_try - 1])
+                continue
             return resp
 
     def _limit_wait(self, resp, secondary):
@@ -322,8 +343,9 @@ class Client:
         return secondary
 
     # --- public calls
-    def rest(self, path, params=None, headers=None, bucket="core", ok=(200,)):
-        resp = self._call(bucket, lambda: self.backend.request("GET", path, params, headers))
+    def rest(self, path, params=None, headers=None, bucket="core", ok=(200,), expect_json=False):
+        resp = self._call(bucket, lambda: self.backend.request("GET", path, params, headers),
+                          expect_json=expect_json)
         if resp.status == 404:
             raise NotFound("Not found on GitHub (or private): %s" % path.split("?")[0])
         if resp.status not in ok:
@@ -338,7 +360,7 @@ class Client:
         headers = {"If-None-Match": etag} if etag else None
         return self.rest("search/repositories", [("q", query), ("sort", "stars"), ("order", "desc"),
                                                  ("per_page", str(per_page)), ("page", str(page))],
-                         headers=headers, bucket="search", ok=(200, 304))
+                         headers=headers, bucket="search", ok=(200, 304), expect_json=True)
 
     def rate_limit(self):
         resp = self._call("rate_limit", lambda: self.backend.request("GET", "rate_limit"))

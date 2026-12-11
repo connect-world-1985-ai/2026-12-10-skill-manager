@@ -157,7 +157,7 @@ def refresh(client, state, now=None, reason="on demand", progress=None):
                 headers = {"If-None-Match": prev["etag"]}
             try:
                 resp = client.rest("repos/%s/git/trees/%s?recursive=1" % (s["full_name"], s["default_branch"]),
-                                   headers=headers, ok=(200, 304))
+                                   headers=headers, ok=(200, 304), expect_json=True)
             except NotFound:
                 stats["errors"] += 1
                 notes.append("seed %s: tree not found" % s["full_name"])
